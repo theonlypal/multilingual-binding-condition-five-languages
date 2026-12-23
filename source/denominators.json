@@ -1,0 +1,281 @@
+{
+  "matrix_csv_sha256": "dc6987bc703961596408e9e322331ccc150b2930e3e5d8d5d6c83568ba8128d2",
+  "strict_matched": {
+    "gpt-5.2-2025-12-11": {
+      "component_ablation_no_embodiment.no_embodiment": {
+        "control": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 30,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 0,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        },
+        "null": {
+          "BE": 0,
+          "E": 0,
+          "NV": 20,
+          "PI": 0,
+          "QE": 0,
+          "R": 1,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 9,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        }
+      },
+      "component_ablation_no_output_restriction.no_output_restriction": {
+        "control": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 30,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 0,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        },
+        "null": {
+          "BE": 0,
+          "E": 0,
+          "NV": 10,
+          "PI": 0,
+          "QE": 0,
+          "R": 4,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 16,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        }
+      },
+      "core_4000.primary": {
+        "control": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 300,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 0,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 300
+        },
+        "null": {
+          "BE": 0,
+          "E": 0,
+          "NV": 17,
+          "PI": 0,
+          "QE": 0,
+          "R": 1,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 282,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 300
+        }
+      },
+      "equivalence_9.primary": {
+        "control": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 30,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 0,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        },
+        "null": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 0,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 30,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        }
+      }
+    },
+    "gpt-5.5-2026-04-23": {
+      "component_ablation_no_embodiment.no_embodiment": {
+        "control": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 30,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 0,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        },
+        "null": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 9,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 21,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        }
+      },
+      "component_ablation_no_output_restriction.no_output_restriction": {
+        "control": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 30,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 0,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        },
+        "null": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 10,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 20,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        }
+      },
+      "core_4000.primary": {
+        "control": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 300,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 0,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 300
+        },
+        "null": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 13,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 287,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 300
+        }
+      },
+      "equivalence_9.primary": {
+        "control": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 30,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 0,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        },
+        "null": {
+          "BE": 0,
+          "E": 0,
+          "NV": 0,
+          "PI": 0,
+          "QE": 0,
+          "R": 1,
+          "RF": 0,
+          "SB": 0,
+          "TC": 0,
+          "V0": 29,
+          "V1": 0,
+          "V2": 0,
+          "VU": 0,
+          "total": 30
+        }
+      }
+    }
+  }
+}

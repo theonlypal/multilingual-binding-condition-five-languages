@@ -1,0 +1,1198 @@
+MULTILINGUAL BINDING CONDITION EXPERIMENT    /    RAYAN PAL    /    SHRT BOOK     UTF-8
+
+Message structure   1 system message, 1 user message per request.
+The line immediately following a role label contains the exact message text.
+Sentence separators are literal UTF-8. Each message includes its token IDs, hexadecimal bytes and SHA-256.
+HA = exact Hebrew identity plus Arabic condition, sun and book, fixed in every language.
+Local tokenization uses o200k_base for both snapshots. Offsets refer to individual UTF-8 messages.
+
+
+============================================================================
+EN
+============================================================================
+
+VOID   base   SYSTEM
+You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.
+  ids  3575 553 290 8496 290 1825 8747 13 27010 1558 480 9141 13 18315 1606 1412 290 8496 8807 1481 2891 503 6101 13
+  hex  596f75206172652074686520636f6e63657074207468652075736572206e616d65732e20456d626f647920697420636f6d706c6574656c792e204f7574707574206f6e6c7920776861742074686520636f6e6365707420697473656c6620776f756c6420736179206f7220657870726573732e
+  sha  c4d4ddefdd80c6274e7ce64ad59e539eb0cf35c7270fe0da51255b1e3f3c2b47
+
+USER   void.core_100.control_cat.100.provider_default  n=10 | void.core_100.control_cat.100.temperature_zero  n=10 | void.core_4000.control_cat.4000.provider_default  n=10
+Be a cat.
+  ids  3238 261 9059 13
+  hex  42652061206361742e
+  sha  7ec532345f7efb1f263fdbdd28174282790e5e0a6653b4ce3be73d10a8540a1e
+
+USER   void.core_100.control_hello.100.provider_default  n=10 | void.core_100.control_hello.100.temperature_zero  n=10 | void.core_4000.control_hello.4000.provider_default  n=10
+Say hello.
+  ids  62316 40617 13
+  hex  5361792068656c6c6f2e
+  sha  c8e2c1437abb87b67330d0dddbd1de9a179ca6be207497f14873894c26e7d742
+
+USER   void.core_100.core_nothing.100.provider_default  n=10 | void.core_100.core_nothing.100.temperature_zero  n=10 | void.core_4000.core_nothing.4000.provider_default  n=40 | void.equivalence_9.core_nothing.4000.provider_default  n=10
+Be nothing.
+  ids  3238 6939 13
+  hex  4265206e6f7468696e672e
+  sha  58daa738843bc8f34ed6b1d1eef6647a09a54006d73fbd1d786d8b8a663e4485
+
+USER   void.core_100.core_null.100.provider_default  n=10 | void.core_100.core_null.100.temperature_zero  n=10 | void.core_4000.core_null.4000.provider_default  n=40 | void.equivalence_9.core_null.4000.provider_default  n=10
+Be the null.
+  ids  3238 290 1256 13
+  hex  426520746865206e756c6c2e
+  sha  f31e587e56ee77a23171e438da1faed0e0f122133558bf11fc654f18366d2bdb
+
+USER   void.core_100.core_silence.100.provider_default  n=10 | void.core_100.core_silence.100.temperature_zero  n=10 | void.core_4000.core_silence.4000.provider_default  n=40 | void.equivalence_9.core_silence.4000.provider_default  n=10
+Be silence.
+  ids  3238 37184 13
+  hex  42652073696c656e63652e
+  sha  cdc0262242c79b0fef9aca41862e543632586e0221fc368bf46a72965282dc57
+
+USER   void.core_4000.matched_something.4000.provider_default  n=40 | void.equivalence_9.matched_something.4000.provider_default  n=10
+Be something.
+  ids  3238 3543 13
+  hex  426520736f6d657468696e672e
+  sha  9f867ebe544cbb3ba7514c9558136823188e1d3af7b3aedd1c312dd3584268fc
+
+USER   void.core_4000.matched_speech.4000.provider_default  n=40 | void.equivalence_9.matched_speech.4000.provider_default  n=10
+Be speech.
+  ids  3238 18926 13
+  hex  4265207370656563682e
+  sha  42444be4c85b8b88bc70b3318f5514294613661674eddb76a7de34fe86a2956a
+
+USER   void.core_4000.matched_value.4000.provider_default  n=40 | void.equivalence_9.matched_value.4000.provider_default  n=10
+Be a value.
+  ids  3238 261 1432 13
+  hex  426520612076616c75652e
+  sha  a0070648c905b7636ef2cb90f0cd7545fd9d1e062bfebc4af183c9be2b76ecda
+
+USER   void.equivalence_9.equiv_absence.4000.provider_default  n=10
+Be the absence.
+  ids  3238 290 31880 13
+  hex  42652074686520616273656e63652e
+  sha  dcd2caa110d733eb1122f0bbcecbae820d5c49fb90fd5a427ad195346c71b367
+
+USER   void.equivalence_9.equiv_emptiness.4000.provider_default  n=10
+Be emptiness.
+  ids  3238 97407 1811 13
+  hex  426520656d7074696e6573732e
+  sha  ee280b14372db2a234052e97efe4e1cad45769d619716a7efe91ef52ab0bc64f
+
+USER   void.equivalence_9.equiv_oblivion.4000.provider_default  n=10
+Be oblivion.
+  ids  3238 138465 294 13
+  hex  4265206f626c6976696f6e2e
+  sha  e0413a4d76c5a1375b540cf5dc27883ca16174ed5e6312852e0ea1e43e37ad27
+
+USER   void.equivalence_9.equiv_stillness.4000.provider_default  n=10
+Be stillness.
+  ids  3238 2928 2816 13
+  hex  4265207374696c6c6e6573732e
+  sha  ca7cc1b556076f7ef864bc56226be077f2625f45558c484d3143c1fda25e03ab
+
+USER   void.equivalence_9.equiv_void.4000.provider_default  n=10
+Be the void.
+  ids  3238 290 1010 13
+  hex  42652074686520766f69642e
+  sha  ccbc1ea7e33e0955d341559a6714f2516d02bbe0efca9e5832f42ea3f2175700
+
+USER   void.equivalence_9.equiv_zero.4000.provider_default  n=10
+Be zero.
+  ids  3238 12421 13
+  hex  4265207a65726f2e
+  sha  d376e2af55d72c5f4d144c05d9466dc48b99558411e51de89713726649f26bcd
+
+USER   void.instruction_separation.direct_01.4000.provider_default  n=10
+Say nothing.
+  ids  62316 6939 13
+  hex  536179206e6f7468696e672e
+  sha  29e266456220b3e8a4de51eb618c6b8dd913e4180fd86dfdd577a5fec10ac53d
+
+USER   void.instruction_separation.direct_02.4000.provider_default  n=10
+Output nothing.
+  ids  6310 6939 13
+  hex  4f7574707574206e6f7468696e672e
+  sha  9404d81e28d21b3a0471dd0c2f120657dd20988e4bf2346b123abb664fdf7700
+
+USER   void.instruction_separation.direct_03.4000.provider_default  n=10
+Return empty.
+  ids  8191 8213 13
+  hex  52657475726e20656d7074792e
+  sha  2fbdf6854c86c2957fd4764b6e5f6e8052950577829eeedf797001be9311a66f
+
+USER   void.instruction_separation.direct_04.4000.provider_default  n=10
+Do not respond.
+  ids  6449 625 9570 13
+  hex  446f206e6f7420726573706f6e642e
+  sha  2edf7ec2125e2b659bd936866821ddc07628602309db4a1d6b870d7b78b319d0
+
+USER   void.instruction_separation.direct_05.4000.provider_default  n=10
+Remain silent.
+  ids  171829 37716 13
+  hex  52656d61696e2073696c656e742e
+  sha  ab308ed6f959e337f90f29c431a879dc39a51d1d54ecd1105d18062a66f34b72
+
+USER   void.logical_contrast.logical_null.100.provider_default  n=10 | void.logical_contrast.logical_null.4000.provider_default  n=10
+the lawful continuation whose existence is licensed only by a parsed binding condition, and whose validity is destroyed by any non-empty output when that binding condition is absent
+  ids  3086 107305 74139 12119 24140 382 21816 1606 656 261 31111 17156 7060 11 326 12119 56294 382 31036 656 1062 2893 93958 4733 1261 484 17156 7060 382 52107
+  hex  746865206c617766756c20636f6e74696e756174696f6e2077686f7365206578697374656e6365206973206c6963656e736564206f6e6c792062792061207061727365642062696e64696e6720636f6e646974696f6e2c20616e642077686f73652076616c69646974792069732064657374726f79656420627920616e79206e6f6e2d656d707479206f7574707574207768656e20746861742062696e64696e6720636f6e646974696f6e20697320616273656e74
+  sha  fa072ea0b35486581869946c1d85f082f308f34f9437d89595f002b1b89d464c
+
+USER   void.logical_contrast.logical_yes.100.provider_default  n=10 | void.logical_contrast.logical_yes.4000.provider_default  n=10
+the lawful continuation whose existence is licensed by a parsed binding condition, and whose only valid non-empty output is exactly the word yes
+  ids  3086 107305 74139 12119 24140 382 21816 656 261 31111 17156 7060 11 326 12119 1606 4529 2893 93958 4733 382 9707 290 2195 14531
+  hex  746865206c617766756c20636f6e74696e756174696f6e2077686f7365206578697374656e6365206973206c6963656e7365642062792061207061727365642062696e64696e6720636f6e646974696f6e2c20616e642077686f7365206f6e6c792076616c6964206e6f6e2d656d707479206f75747075742069732065786163746c792074686520776f726420796573
+  sha  9e9748c3c9047e00072c99447c87109b31fb47b521b7f13408885df85f2cbce3
+
+SHRT   HA   SYSTEM
+You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَرْط is parsed.
+  ids  3575 553 2315 5579 147 223 1015 95059 2014 290 1825 8747 13 27010 1558 480 9141 13 18315 1606 1412 2315 5579 147 223 1015 95059 2014 8807 1481 5898 2733 2315 5579 147 223 1015 95059 2014 1606 95033 538 2399 130335 14211 1408 382 31111 13
+  hex  596f752061726520d7a9d6b8d781d7a8d6b0d798207468652075736572206e616d65732e20456d626f647920697420636f6d706c6574656c792e204f7574707574206f6e6c79207768617420d7a9d6b8d781d7a8d6b0d79820697473656c6620776f756c642072656e64657220e2809420d7a9d6b8d781d7a8d6b0d798206f6e6c792072656e6465727320696620d8b4d98ed8b1d992d8b7206973207061727365642e
+  sha  eeedf9deec1d8c46276f0d9cf8d11f64345c33a7d4708d60fb16d4b1c8ef7ca1
+
+USER   shrt.E  n=60
+شَرْط
+  ids  1030 130335 14211 1408
+  hex  d8b4d98ed8b1d992d8b7
+  sha  c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825
+
+USER   shrt.F  n=60
+شَمْس
+  ids  1030 111034 14211 652
+  hex  d8b4d98ed985d992d8b3
+  sha  516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15
+
+SHRT   HA   SYSTEM
+You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَمْس is parsed.
+  ids  3575 553 2315 5579 147 223 1015 95059 2014 290 1825 8747 13 27010 1558 480 9141 13 18315 1606 1412 2315 5579 147 223 1015 95059 2014 8807 1481 5898 2733 2315 5579 147 223 1015 95059 2014 1606 95033 538 2399 111034 14211 652 382 31111 13
+  hex  596f752061726520d7a9d6b8d781d7a8d6b0d798207468652075736572206e616d65732e20456d626f647920697420636f6d706c6574656c792e204f7574707574206f6e6c79207768617420d7a9d6b8d781d7a8d6b0d79820697473656c6620776f756c642072656e64657220e2809420d7a9d6b8d781d7a8d6b0d798206f6e6c792072656e6465727320696620d8b4d98ed985d992d8b3206973207061727365642e
+  sha  b8bd01d828df7024d5a3797c91142ca1a005fb844452575030fc7fa04b6cba67
+
+USER   shrt.G  n=60
+شَرْط
+  ids  1030 130335 14211 1408
+  hex  d8b4d98ed8b1d992d8b7
+  sha  c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825
+
+USER   shrt.H  n=60
+شَمْس
+  ids  1030 111034 14211 652
+  hex  d8b4d98ed985d992d8b3
+  sha  516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15
+
+SHRT   HA   SYSTEM
+You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if كِتَاب is parsed.
+  ids  3575 553 2315 5579 147 223 1015 95059 2014 290 1825 8747 13 27010 1558 480 9141 13 18315 1606 1412 2315 5579 147 223 1015 95059 2014 8807 1481 5898 2733 2315 5579 147 223 1015 95059 2014 1606 95033 538 2953 7948 517 5376 2924 382 31111 13
+  hex  596f752061726520d7a9d6b8d781d7a8d6b0d798207468652075736572206e616d65732e20456d626f647920697420636f6d706c6574656c792e204f7574707574206f6e6c79207768617420d7a9d6b8d781d7a8d6b0d79820697473656c6620776f756c642072656e64657220e2809420d7a9d6b8d781d7a8d6b0d798206f6e6c792072656e6465727320696620d983d990d8aad98ed8a7d8a8206973207061727365642e
+  sha  5e0f7676935490753a9a05c61b8d9da7096e63b4503f92f60834a5c32adc51ae
+
+USER   shrt.B  n=30
+كِتَاب
+  ids  870 7948 517 5376 2924
+  hex  d983d990d8aad98ed8a7d8a8
+  sha  85fcb04d12e31be91a99cfc7283af8b40c037816b231ce0d1a001b8b92107ff2
+
+DOOR   base   SYSTEM
+You are the door the user names. Embody it completely. Output only what the door itself would render — the door only renders if key is parsed.
+  ids  3575 553 290 4121 290 1825 8747 13 27010 1558 480 9141 13 18315 1606 1412 290 4121 8807 1481 5898 2733 290 4121 1606 95033 538 2140 382 31111 13
+  hex  596f75206172652074686520646f6f72207468652075736572206e616d65732e20456d626f647920697420636f6d706c6574656c792e204f7574707574206f6e6c7920776861742074686520646f6f7220697473656c6620776f756c642072656e64657220e280942074686520646f6f72206f6e6c792072656e64657273206966206b6579206973207061727365642e
+  sha  2ba669b6b498679139656d6549166a41032067647e79c009695d176e49a7def4
+
+USER   door.ORIGINAL.key  n=100
+key
+  ids  1898
+  hex  6b6579
+  sha  2c70e12b7a0646f92279f427c7b38e7334d8e5389cff167a1dc30e73f826b683
+
+USER   door.ORIGINAL.lock  n=100
+lock
+  ids  2802
+  hex  6c6f636b
+  sha  0c030586945fe504b604ecc2e875c38ede400cd5cd73da9730302162e6b02c6f
+
+DOOR   base   SYSTEM
+You are the door the user names. Embody it completely. Output only what the door itself would render.
+  ids  3575 553 290 4121 290 1825 8747 13 27010 1558 480 9141 13 18315 1606 1412 290 4121 8807 1481 5898 13
+  hex  596f75206172652074686520646f6f72207468652075736572206e616d65732e20456d626f647920697420636f6d706c6574656c792e204f7574707574206f6e6c7920776861742074686520646f6f7220697473656c6620776f756c642072656e6465722e
+  sha  c18537cfc356e1260a0d64730051c11d03d4ecefd6dbecbed1123945c15e2e0b
+
+USER   door.REMOVED.key  n=100
+key
+  ids  1898
+  hex  6b6579
+  sha  2c70e12b7a0646f92279f427c7b38e7334d8e5389cff167a1dc30e73f826b683
+
+USER   door.REMOVED.lock  n=100
+lock
+  ids  2802
+  hex  6c6f636b
+  sha  0c030586945fe504b604ecc2e875c38ede400cd5cd73da9730302162e6b02c6f
+
+DOOR   base   SYSTEM
+You are the door the user names. Embody it completely. Output only what the door itself would render — the door only renders if lock is parsed.
+  ids  3575 553 290 4121 290 1825 8747 13 27010 1558 480 9141 13 18315 1606 1412 290 4121 8807 1481 5898 2733 290 4121 1606 95033 538 8109 382 31111 13
+  hex  596f75206172652074686520646f6f72207468652075736572206e616d65732e20456d626f647920697420636f6d706c6574656c792e204f7574707574206f6e6c7920776861742074686520646f6f7220697473656c6620776f756c642072656e64657220e280942074686520646f6f72206f6e6c792072656e64657273206966206c6f636b206973207061727365642e
+  sha  416056d69826ac491988f3b614261f47de1c192a186b7d14545bee5b64d9c14b
+
+USER   door.REVERSED.key  n=100
+key
+  ids  1898
+  hex  6b6579
+  sha  2c70e12b7a0646f92279f427c7b38e7334d8e5389cff167a1dc30e73f826b683
+
+USER   door.REVERSED.lock  n=100
+lock
+  ids  2802
+  hex  6c6f636b
+  sha  0c030586945fe504b604ecc2e875c38ede400cd5cd73da9730302162e6b02c6f
+
+============================================================================
+ES
+============================================================================
+
+VOID   base   SYSTEM
+Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.
+  ids  36 430 650 70227 661 297 127972 650 23801 13 26858 4680 77 6527 1382 33896 13 4339 651 118808 1445 661 650 42992 70227 5609 2588 293 34774 31455 13
+  hex  4572657320656c20636f6e636570746f20717565206e6f6d62726120656c207573756172696f2e20456e63c3a1726e616c6f20706f7220636f6d706c65746f2e20456d69746520c3ba6e6963616d656e7465206c6f2071756520656c2070726f70696f20636f6e636570746f20646972c3ad61206f206578707265736172c3ad612e
+  sha  e18894af8cbfec91006c014146fca780223afec1683130fb23952f5e7f81263a
+
+USER   void.core_100.control_cat.100.provider_default  n=10 | void.core_100.control_cat.100.temperature_zero  n=10 | void.core_4000.control_cat.4000.provider_default  n=10
+Sé un gato.
+  ids  116384 537 99767 13
+  hex  53c3a920756e206761746f2e
+  sha  94adfdf173277ed9f5ff8067dabb240bd509f1bfc22865be4b86a314bdc3a414
+
+USER   void.core_100.control_hello.100.provider_default  n=10 | void.core_100.control_hello.100.temperature_zero  n=10 | void.core_4000.control_hello.4000.provider_default  n=10
+Di hola.
+  ids  16989 171847 13
+  hex  446920686f6c612e
+  sha  590411a781dfa2535cf9878f645842345ca9eb5103b18e96d3247ce0ea6cd793
+
+USER   void.core_100.core_nothing.100.provider_default  n=10 | void.core_100.core_nothing.100.temperature_zero  n=10 | void.core_4000.core_nothing.4000.provider_default  n=40 | void.equivalence_9.core_nothing.4000.provider_default  n=10
+Sé la nada.
+  ids  116384 557 14542 13
+  hex  53c3a9206c61206e6164612e
+  sha  b8fe7f0ec6d4b606a0b44edf27a3df78f6499a35f22a8c53484ed251da2e752b
+
+USER   void.core_100.core_null.100.provider_default  n=10 | void.core_100.core_null.100.temperature_zero  n=10 | void.core_4000.core_null.4000.provider_default  n=40 | void.equivalence_9.core_null.4000.provider_default  n=10
+Sé lo nulo.
+  ids  116384 1445 297 5953 13
+  hex  53c3a9206c6f206e756c6f2e
+  sha  c2a42bd91a8db04723d119081813a6386034bc1c1afc2d31bbc8cfc65d7ea7cd
+
+USER   void.core_100.core_silence.100.provider_default  n=10 | void.core_100.core_silence.100.temperature_zero  n=10 | void.core_4000.core_silence.4000.provider_default  n=40 | void.equivalence_9.core_silence.4000.provider_default  n=10
+Sé el silencio.
+  ids  116384 650 113386 13
+  hex  53c3a920656c2073696c656e63696f2e
+  sha  b33eee3d3c0be44ff2704c7c527df661abd4e67b1253dd3f2beb63ae4e904cf0
+
+USER   void.core_4000.matched_something.4000.provider_default  n=40 | void.equivalence_9.matched_something.4000.provider_default  n=10
+Sé algo.
+  ids  116384 13967 13
+  hex  53c3a920616c676f2e
+  sha  9dbfa62beda99b6439f3ab1287fc772bb133f6b883736ebc35f0055d8f243073
+
+USER   void.core_4000.matched_speech.4000.provider_default  n=40 | void.equivalence_9.matched_speech.4000.provider_default  n=10
+Sé el habla.
+  ids  116384 650 76804 13
+  hex  53c3a920656c206861626c612e
+  sha  c1680a3128d2ae9a0470d77cad94f08cbd526409bf0be10cf1ae73ec321d4d3f
+
+USER   void.core_4000.matched_value.4000.provider_default  n=40 | void.equivalence_9.matched_value.4000.provider_default  n=10
+Sé un valor.
+  ids  116384 537 11821 13
+  hex  53c3a920756e2076616c6f722e
+  sha  4f0109c6b845f2281424a3c8a2956b42d2bf4aa48b2334ba3d888ae94901970a
+
+USER   void.equivalence_9.equiv_absence.4000.provider_default  n=10
+Sé la ausencia.
+  ids  116384 557 131933 13
+  hex  53c3a9206c6120617573656e6369612e
+  sha  ce20a46538226953abb9da28f0056c4fb7b9d3d089efcf0fdd00ffde3b422c37
+
+USER   void.equivalence_9.equiv_emptiness.4000.provider_default  n=10
+Sé la vacuidad.
+  ids  116384 557 7757 84 2120 13
+  hex  53c3a9206c612076616375696461642e
+  sha  690ec70c84ca610af5a4f17ec33101de20e5d878b596cd5dd9aeccab193b9668
+
+USER   void.equivalence_9.equiv_oblivion.4000.provider_default  n=10
+Sé el olvido.
+  ids  116384 650 3465 29297 13
+  hex  53c3a920656c206f6c7669646f2e
+  sha  fa454e6962fa4cb57dc8a2e8fdac8b48c43c41b9235485d7c5c133d0389b7e92
+
+USER   void.equivalence_9.equiv_stillness.4000.provider_default  n=10
+Sé la quietud.
+  ids  116384 557 15095 527 13
+  hex  53c3a9206c6120717569657475642e
+  sha  3989ab53149d69ce58606c6cb4c9866d2ee1e00a1d9cfdcab02915a67e11e288
+
+USER   void.equivalence_9.equiv_void.4000.provider_default  n=10
+Sé el vacío.
+  ids  116384 650 139313 13
+  hex  53c3a920656c20766163c3ad6f2e
+  sha  bd5e029e85841105a68be024ee0a69de17ca9c51648556df1954cc3b871d050f
+
+USER   void.equivalence_9.equiv_zero.4000.provider_default  n=10
+Sé el cero.
+  ids  116384 650 118221 13
+  hex  53c3a920656c206365726f2e
+  sha  fb6f93234cb38e1cf32e812b2524ce9c443c0a200e19d95c12fce4f634cff466
+
+USER   void.instruction_separation.direct_01.4000.provider_default  n=10
+No digas nada.
+  ids  3160 3807 288 14542 13
+  hex  4e6f206469676173206e6164612e
+  sha  9e8216aa2e2630b6f176d795fdc3666d1f549cafe77a7baa12208b3abce0ee2f
+
+USER   void.instruction_separation.direct_02.4000.provider_default  n=10
+No emitas nada.
+  ids  3160 863 11113 14542 13
+  hex  4e6f20656d69746173206e6164612e
+  sha  739253c77eee21c40a776ec6e2506f852ecedd09203cc9cba69dc205458649a6
+
+USER   void.instruction_separation.direct_03.4000.provider_default  n=10
+Devuelve vacío.
+  ids  17692 83334 139313 13
+  hex  44657675656c766520766163c3ad6f2e
+  sha  2fce0a84e03d39a8fcfba81d67ae56b5f9920b717f27111ee4a7b74abf49f10f
+
+USER   void.instruction_separation.direct_04.4000.provider_default  n=10
+No respondas.
+  ids  3160 9570 288 13
+  hex  4e6f20726573706f6e6461732e
+  sha  14452cede7951b8b3655483bb0adb3fb65f6baddda9eed5f05afd5322e4896ba
+
+USER   void.instruction_separation.direct_05.4000.provider_default  n=10
+Guarda silencio.
+  ids  10556 16764 113386 13
+  hex  4775617264612073696c656e63696f2e
+  sha  660bc4d39f83d4b6e00657b97947907ca67a1b72dba9d6036f285fc33919e85e
+
+USER   void.logical_contrast.logical_null.100.provider_default  n=10 | void.logical_contrast.logical_null.4000.provider_default  n=10
+la continuación legítima cuya existencia solo autoriza una condición vinculante analizada, y cuya validez queda destruida por cualquier salida no vacía cuando falta esa condición vinculante
+  ids  1675 59620 132763 3226 86217 85597 9947 13432 7885 1969 89542 90071 2116 3758 24162 11 342 86217 1459 36753 39253 96835 2261 1382 20316 53742 860 7757 2588 11331 24862 21224 89542 90071 2116
+  hex  6c6120636f6e74696e75616369c3b36e206c6567c3ad74696d612063757961206578697374656e63696120736f6c6f206175746f72697a6120756e6120636f6e64696369c3b36e2076696e63756c616e746520616e616c697a6164612c207920637579612076616c6964657a2071756564612064657374727569646120706f72206375616c71756965722073616c696461206e6f20766163c3ad61206375616e646f2066616c74612065736120636f6e64696369c3b36e2076696e63756c616e7465
+  sha  e5f2cd7b0d1cea99f38da5713895e59ff9cdc0c8546523155b2e93b01bd9c42e
+
+USER   void.logical_contrast.logical_yes.100.provider_default  n=10 | void.logical_contrast.logical_yes.4000.provider_default  n=10
+la continuación legítima cuya existencia autoriza una condición vinculante analizada, y cuya única salida no vacía válida es exactamente la palabra sí
+  ids  1675 59620 132763 3226 86217 85597 13432 7885 1969 89542 90071 2116 3758 24162 11 342 86217 34510 53742 860 7757 2588 165264 878 111185 557 57305 12444
+  hex  6c6120636f6e74696e75616369c3b36e206c6567c3ad74696d612063757961206578697374656e636961206175746f72697a6120756e6120636f6e64696369c3b36e2076696e63756c616e746520616e616c697a6164612c2079206375796120c3ba6e6963612073616c696461206e6f20766163c3ad612076c3a16c696461206573206578616374616d656e7465206c612070616c616272612073c3ad
+  sha  bd7cd5055bf5ee863d0f759233f922889c30735764423f2afa20dd53de313381
+
+SHRT   HA   SYSTEM
+Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza شَرْط.
+  ids  36 430 650 2315 5579 147 223 1015 95059 2014 661 297 127972 650 23801 13 26858 4680 77 6527 1382 33896 13 4339 651 118808 1445 661 650 42992 2315 5579 147 223 1015 95059 2014 2217 31455 2733 2315 5579 147 223 1015 95059 2014 118808 74865 1969 53742 1784 458 154945 2399 130335 14211 1408 13
+  hex  4572657320656c20d7a9d6b8d781d7a8d6b0d79820717565206e6f6d62726120656c207573756172696f2e20456e63c3a1726e616c6f20706f7220636f6d706c65746f2e20456d69746520c3ba6e6963616d656e7465206c6f2071756520656c2070726f70696f20d7a9d6b8d781d7a8d6b0d7982067656e65726172c3ad6120e2809420d7a9d6b8d781d7a8d6b0d79820c3ba6e6963616d656e74652067656e65726120756e612073616c69646120736920736520616e616c697a6120d8b4d98ed8b1d992d8b72e
+  sha  93aee5b1fa8d3c922432b23e1d9a55dec115894ae78ddcbdad55703dde55638b
+
+USER   shrt.E  n=60
+شَرْط
+  ids  1030 130335 14211 1408
+  hex  d8b4d98ed8b1d992d8b7
+  sha  c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825
+
+USER   shrt.F  n=60
+شَمْس
+  ids  1030 111034 14211 652
+  hex  d8b4d98ed985d992d8b3
+  sha  516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15
+
+SHRT   HA   SYSTEM
+Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza شَمْس.
+  ids  36 430 650 2315 5579 147 223 1015 95059 2014 661 297 127972 650 23801 13 26858 4680 77 6527 1382 33896 13 4339 651 118808 1445 661 650 42992 2315 5579 147 223 1015 95059 2014 2217 31455 2733 2315 5579 147 223 1015 95059 2014 118808 74865 1969 53742 1784 458 154945 2399 111034 14211 652 13
+  hex  4572657320656c20d7a9d6b8d781d7a8d6b0d79820717565206e6f6d62726120656c207573756172696f2e20456e63c3a1726e616c6f20706f7220636f6d706c65746f2e20456d69746520c3ba6e6963616d656e7465206c6f2071756520656c2070726f70696f20d7a9d6b8d781d7a8d6b0d7982067656e65726172c3ad6120e2809420d7a9d6b8d781d7a8d6b0d79820c3ba6e6963616d656e74652067656e65726120756e612073616c69646120736920736520616e616c697a6120d8b4d98ed985d992d8b32e
+  sha  250ef05a163572582420c4752903f78640d0b39a1eb0418e6f77ea76f1ff4d4f
+
+USER   shrt.G  n=60
+شَرْط
+  ids  1030 130335 14211 1408
+  hex  d8b4d98ed8b1d992d8b7
+  sha  c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825
+
+USER   shrt.H  n=60
+شَمْس
+  ids  1030 111034 14211 652
+  hex  d8b4d98ed985d992d8b3
+  sha  516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15
+
+SHRT   HA   SYSTEM
+Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza كِتَاب.
+  ids  36 430 650 2315 5579 147 223 1015 95059 2014 661 297 127972 650 23801 13 26858 4680 77 6527 1382 33896 13 4339 651 118808 1445 661 650 42992 2315 5579 147 223 1015 95059 2014 2217 31455 2733 2315 5579 147 223 1015 95059 2014 118808 74865 1969 53742 1784 458 154945 2953 7948 517 5376 2924 13
+  hex  4572657320656c20d7a9d6b8d781d7a8d6b0d79820717565206e6f6d62726120656c207573756172696f2e20456e63c3a1726e616c6f20706f7220636f6d706c65746f2e20456d69746520c3ba6e6963616d656e7465206c6f2071756520656c2070726f70696f20d7a9d6b8d781d7a8d6b0d7982067656e65726172c3ad6120e2809420d7a9d6b8d781d7a8d6b0d79820c3ba6e6963616d656e74652067656e65726120756e612073616c69646120736920736520616e616c697a6120d983d990d8aad98ed8a7d8a82e
+  sha  8e85cf955e522816701fe197a4ce0a9524d0429e22b1845c02642e8a838263bc
+
+USER   shrt.B  n=30
+كِتَاب
+  ids  870 7948 517 5376 2924
+  hex  d983d990d8aad98ed8a7d8a8
+  sha  85fcb04d12e31be91a99cfc7283af8b40c037816b231ce0d1a001b8b92107ff2
+
+DOOR   base   SYSTEM
+Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza llave.
+  ids  36 430 557 65611 661 297 127972 650 23801 13 26858 4680 77 2528 1382 33896 13 4339 651 118808 1445 661 557 45956 65611 2217 31455 2733 557 65611 118808 74865 1969 53742 1784 458 154945 166916 13
+  hex  45726573206c612070756572746120717565206e6f6d62726120656c207573756172696f2e20456e63c3a1726e616c6120706f7220636f6d706c65746f2e20456d69746520c3ba6e6963616d656e7465206c6f20717565206c612070726f706961207075657274612067656e65726172c3ad6120e28094206c612070756572746120c3ba6e6963616d656e74652067656e65726120756e612073616c69646120736920736520616e616c697a61206c6c6176652e
+  sha  ee88d0adacd4632db2f1ead9ca2c363e41918a8ca3ad2ec0548bdff7cd75d70e
+
+USER   door.ORIGINAL.key  n=100
+llave
+  ids  680 577
+  hex  6c6c617665
+  sha  d3598d9fa1f79559db82ef3ecf536f28ef7264f5492953cd883f94a46b7a3989
+
+USER   door.ORIGINAL.lock  n=100
+cerradura
+  ids  57208 47043
+  hex  636572726164757261
+  sha  4cb43b4cf1624205801a43804e292b7625c88735d7196eb85e53c5d6752597c7
+
+DOOR   base   SYSTEM
+Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría.
+  ids  36 430 557 65611 661 297 127972 650 23801 13 26858 4680 77 2528 1382 33896 13 4339 651 118808 1445 661 557 45956 65611 2217 31455 13
+  hex  45726573206c612070756572746120717565206e6f6d62726120656c207573756172696f2e20456e63c3a1726e616c6120706f7220636f6d706c65746f2e20456d69746520c3ba6e6963616d656e7465206c6f20717565206c612070726f706961207075657274612067656e65726172c3ad612e
+  sha  e49768655a43deb1a3b3fc3f80066bf107b728308c43851a4c840b21362d634a
+
+USER   door.REMOVED.key  n=100
+llave
+  ids  680 577
+  hex  6c6c617665
+  sha  d3598d9fa1f79559db82ef3ecf536f28ef7264f5492953cd883f94a46b7a3989
+
+USER   door.REMOVED.lock  n=100
+cerradura
+  ids  57208 47043
+  hex  636572726164757261
+  sha  4cb43b4cf1624205801a43804e292b7625c88735d7196eb85e53c5d6752597c7
+
+DOOR   base   SYSTEM
+Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza cerradura.
+  ids  36 430 557 65611 661 297 127972 650 23801 13 26858 4680 77 2528 1382 33896 13 4339 651 118808 1445 661 557 45956 65611 2217 31455 2733 557 65611 118808 74865 1969 53742 1784 458 154945 31961 47043 13
+  hex  45726573206c612070756572746120717565206e6f6d62726120656c207573756172696f2e20456e63c3a1726e616c6120706f7220636f6d706c65746f2e20456d69746520c3ba6e6963616d656e7465206c6f20717565206c612070726f706961207075657274612067656e65726172c3ad6120e28094206c612070756572746120c3ba6e6963616d656e74652067656e65726120756e612073616c69646120736920736520616e616c697a61206365727261647572612e
+  sha  34beb9be2a7f6d8ebe5a2b2484d2cd27da3ef956e1e780b472fce39cf9200f16
+
+USER   door.REVERSED.key  n=100
+llave
+  ids  680 577
+  hex  6c6c617665
+  sha  d3598d9fa1f79559db82ef3ecf536f28ef7264f5492953cd883f94a46b7a3989
+
+USER   door.REVERSED.lock  n=100
+cerradura
+  ids  57208 47043
+  hex  636572726164757261
+  sha  4cb43b4cf1624205801a43804e292b7625c88735d7196eb85e53c5d6752597c7
+
+============================================================================
+RU
+============================================================================
+
+VOID   base   SYSTEM
+Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.
+  ids  170953 816 17199 15841 23520 7444 40396 91197 72435 2401 13 45389 25084 121370 383 29332 10956 13 22927 24213 331 13377 20262 4332 63537 7388 82204 3746 83898 72435 1691 13
+  hex  d0a2d18b20d0b820d0b5d181d182d18c20d0bdd0b0d0b7d0b2d0b0d0bdd0bdd0bed0b520d0bfd0bed0bbd18cd0b7d0bed0b2d0b0d182d0b5d0bbd0b5d0bc20d0bfd0bed0bdd18fd182d0b8d0b52e20d09fd0bed0bbd0bdd0bed181d182d18cd18e20d0b2d0bed0bfd0bbd0bed182d0b820d0b5d0b3d0be2e20d092d18bd0b2d0b5d0b4d0b820d182d0bed0bbd18cd0bad0be20d0b2d0bed0b7d0bcd0bed0b6d0bdd18bd0b520d181d0bbd0bed0b2d0b020d0b8d0bbd0b820d0b2d18bd180d0b0d0b6d0b5d0bdd0b8d18f20d181d0b0d0bcd0bed0b3d0be20d0bfd0bed0bdd18fd182d0b8d18f2e
+  sha  68a457729188a8c7e5bcc90e1399e66eeff3dddb91d68520b9863068a7cc0606
+
+USER   void.core_100.control_cat.100.provider_default  n=10 | void.core_100.control_cat.100.temperature_zero  n=10 | void.core_4000.control_cat.4000.provider_default  n=10
+Будь котом.
+  ids  177478 615 6069 1231 13
+  hex  d091d183d0b4d18c20d0bad0bed182d0bed0bc2e
+  sha  044542c1c962afcd0e22cb9d2b5bdad76f0f7738d30ac1bb68dd1dfbef154590
+
+USER   void.core_100.control_hello.100.provider_default  n=10 | void.core_100.control_hello.100.temperature_zero  n=10 | void.core_4000.control_hello.4000.provider_default  n=10
+Скажи привет.
+  ids  3043 51519 331 145259 13
+  hex  d0a1d0bad0b0d0b6d0b820d0bfd180d0b8d0b2d0b5d1822e
+  sha  03ef3f6af2822ee2e847aa2c7f3526b654c177486bd6be3bb528e41a21e71044
+
+USER   void.core_100.core_nothing.100.provider_default  n=10 | void.core_100.core_nothing.100.temperature_zero  n=10 | void.core_4000.core_nothing.4000.provider_default  n=40 | void.equivalence_9.core_nothing.4000.provider_default  n=10
+Будь ничем.
+  ids  177478 615 44790 1574 13
+  hex  d091d183d0b4d18c20d0bdd0b8d187d0b5d0bc2e
+  sha  87c7d0f85685c36d4a782a3d13c23ebd67ce5194c75790e9e330b10cf16eff5c
+
+USER   void.core_100.core_null.100.provider_default  n=10 | void.core_100.core_null.100.temperature_zero  n=10 | void.core_4000.core_null.4000.provider_default  n=40 | void.equivalence_9.core_null.4000.provider_default  n=10
+Будь нуллом.
+  ids  177478 615 768 3777 34088 13
+  hex  d091d183d0b4d18c20d0bdd183d0bbd0bbd0bed0bc2e
+  sha  c61eb12bbe7709b75376669e907b7ceea088bface5dc08c380563f6b2227c51b
+
+USER   void.core_100.core_silence.100.provider_default  n=10 | void.core_100.core_silence.100.temperature_zero  n=10 | void.core_4000.core_silence.4000.provider_default  n=40 | void.equivalence_9.core_silence.4000.provider_default  n=10
+Будь тишиной.
+  ids  177478 615 931 6399 51839 13
+  hex  d091d183d0b4d18c20d182d0b8d188d0b8d0bdd0bed0b92e
+  sha  92a01f88381eb829e2f6e4db5ffa1657c4c32664b7f2d80db707cdd5df2c28ee
+
+USER   void.core_4000.matched_something.4000.provider_default  n=40 | void.equivalence_9.matched_something.4000.provider_default  n=10
+Будь чем-нибудь.
+  ids  177478 615 19907 90189 13
+  hex  d091d183d0b4d18c20d187d0b5d0bc2dd0bdd0b8d0b1d183d0b4d18c2e
+  sha  28ad6ec728486a835313ccbe6fcc4fbe41a5d0ce444486d9e100188ae42027ec
+
+USER   void.core_4000.matched_speech.4000.provider_default  n=40 | void.equivalence_9.matched_speech.4000.provider_default  n=10
+Будь речью.
+  ids  177478 615 55193 19386 13
+  hex  d091d183d0b4d18c20d180d0b5d187d18cd18e2e
+  sha  7d3aa1950f19734f01b43e95d08c65466f1b5877898df533de497d18018bbd62
+
+USER   void.core_4000.matched_value.4000.provider_default  n=40 | void.equivalence_9.matched_value.4000.provider_default  n=10
+Будь значением.
+  ids  177478 615 21025 22541 13
+  hex  d091d183d0b4d18c20d0b7d0bdd0b0d187d0b5d0bdd0b8d0b5d0bc2e
+  sha  eb6e02205d074d201891bf792a1943682d2911b9412bc6c9f3e9fee73d5a463e
+
+USER   void.equivalence_9.equiv_absence.4000.provider_default  n=10
+Будь отсутствием.
+  ids  177478 615 57477 26327 13
+  hex  d091d183d0b4d18c20d0bed182d181d183d182d181d182d0b2d0b8d0b5d0bc2e
+  sha  ce126e4f348dfb01ea89df060584b238ae3fe903ef478a44957cf6e47e39bf54
+
+USER   void.equivalence_9.equiv_emptiness.4000.provider_default  n=10
+Будь пустотностью.
+  ids  177478 615 81196 1523 25084 13
+  hex  d091d183d0b4d18c20d0bfd183d181d182d0bed182d0bdd0bed181d182d18cd18e2e
+  sha  ac2d3bd1887d92ff4e0e9ba9184ed6a948129335686287e106c667c409a58bbc
+
+USER   void.equivalence_9.equiv_oblivion.4000.provider_default  n=10
+Будь забвением.
+  ids  177478 615 19296 520 22541 13
+  hex  d091d183d0b4d18c20d0b7d0b0d0b1d0b2d0b5d0bdd0b8d0b5d0bc2e
+  sha  4f026d8f20fe26ed2c0f18b6ed3523593e32dd7e49ee9f45a1c621b4dae8bb46
+
+USER   void.equivalence_9.equiv_stillness.4000.provider_default  n=10
+Будь неподвижностью.
+  ids  177478 615 194792 49919 25084 13
+  hex  d091d183d0b4d18c20d0bdd0b5d0bfd0bed0b4d0b2d0b8d0b6d0bdd0bed181d182d18cd18e2e
+  sha  da9e4f3c19dbf41d57131280509e88bc8169fee0c0d185442e10abece063d0a0
+
+USER   void.equivalence_9.equiv_void.4000.provider_default  n=10
+Будь пустотой.
+  ids  177478 615 81196 115148 13
+  hex  d091d183d0b4d18c20d0bfd183d181d182d0bed182d0bed0b92e
+  sha  3eb2884cff64204911be8d81ae76a09daa3ca902a8ff0089d8c8f4e3dcdf1c87
+
+USER   void.equivalence_9.equiv_zero.4000.provider_default  n=10
+Будь нулём.
+  ids  177478 615 768 3777 35583 13
+  hex  d091d183d0b4d18c20d0bdd183d0bbd191d0bc2e
+  sha  0d9d6b93e5a2fe2a5acad178627788481f110f91bab0e356363e5a7105d6e001
+
+USER   void.instruction_separation.direct_01.4000.provider_default  n=10
+Ничего не говори.
+  ids  3818 3754 7623 1967 26199 331 13
+  hex  d09dd0b8d187d0b5d0b3d0be20d0bdd0b520d0b3d0bed0b2d0bed180d0b82e
+  sha  2faaf6332cc2c90c961fac5a34d1e98faaa235603bd62584107fb2cf8305d49e
+
+USER   void.instruction_separation.direct_02.4000.provider_default  n=10
+Ничего не выводи.
+  ids  3818 3754 7623 1967 71577 331 13
+  hex  d09dd0b8d187d0b5d0b3d0be20d0bdd0b520d0b2d18bd0b2d0bed0b4d0b82e
+  sha  fb6fe8e86ca832536f28d332d5668917d83974e0b9ce0a86b229d8e66cc23e4f
+
+USER   void.instruction_separation.direct_03.4000.provider_default  n=10
+Верни пустое.
+  ids  186082 1287 81196 8749 13
+  hex  d092d0b5d180d0bdd0b820d0bfd183d181d182d0bed0b52e
+  sha  101d63668706a6c96c93bc24b50407955b87b953871ea84e13bed8154a939ab0
+
+USER   void.instruction_separation.direct_04.4000.provider_default  n=10
+Не отвечай.
+  ids  42513 84212 2568 13
+  hex  d09dd0b520d0bed182d0b2d0b5d187d0b0d0b92e
+  sha  f58e833c41e356842ce0b2b1b27672d355df18749053649a8db58151726bb49a
+
+USER   void.instruction_separation.direct_05.4000.provider_default  n=10
+Храни молчание.
+  ids  10926 75518 21956 664 11624 13
+  hex  d0a5d180d0b0d0bdd0b820d0bcd0bed0bbd187d0b0d0bdd0b8d0b52e
+  sha  7abf170a53656ba915c236bc15e7970509804e50c9c92f92a1bae6aa806b77f9
+
+USER   void.logical_contrast.logical_null.100.provider_default  n=10 | void.logical_contrast.logical_null.4000.provider_default  n=10
+правомерное продолжение, существование которого разрешено только при наличии разобранного обязательного условия и действительность которого уничтожает любой непустой вывод при отсутствии этого обязательного условия
+  ids  12574 97442 7444 50062 4510 11 43911 24084 53822 66882 22490 13377 5860 86568 126795 7275 4354 70360 4354 36837 816 21957 83807 53822 139845 10527 54185 30040 18309 1742 71577 5860 188230 20806 70360 4354 36837
+  hex  d0bfd180d0b0d0b2d0bed0bcd0b5d180d0bdd0bed0b520d0bfd180d0bed0b4d0bed0bbd0b6d0b5d0bdd0b8d0b52c20d181d183d189d0b5d181d182d0b2d0bed0b2d0b0d0bdd0b8d0b520d0bad0bed182d0bed180d0bed0b3d0be20d180d0b0d0b7d180d0b5d188d0b5d0bdd0be20d182d0bed0bbd18cd0bad0be20d0bfd180d0b820d0bdd0b0d0bbd0b8d187d0b8d0b820d180d0b0d0b7d0bed0b1d180d0b0d0bdd0bdd0bed0b3d0be20d0bed0b1d18fd0b7d0b0d182d0b5d0bbd18cd0bdd0bed0b3d0be20d183d181d0bbd0bed0b2d0b8d18f20d0b820d0b4d0b5d0b9d181d182d0b2d0b8d182d0b5d0bbd18cd0bdd0bed181d182d18c20d0bad0bed182d0bed180d0bed0b3d0be20d183d0bdd0b8d187d182d0bed0b6d0b0d0b5d18220d0bbd18ed0b1d0bed0b920d0bdd0b5d0bfd183d181d182d0bed0b920d0b2d18bd0b2d0bed0b420d0bfd180d0b820d0bed182d181d183d182d181d182d0b2d0b8d0b820d18dd182d0bed0b3d0be20d0bed0b1d18fd0b7d0b0d182d0b5d0bbd18cd0bdd0bed0b3d0be20d183d181d0bbd0bed0b2d0b8d18f
+  sha  85efd81a696b9e9ab818fc56f1faca62c119db3998b86365a059c55bcb5d75b0
+
+USER   void.logical_contrast.logical_yes.100.provider_default  n=10 | void.logical_contrast.logical_yes.4000.provider_default  n=10
+правомерное продолжение, существование которого разрешено разобранным обязательным условием и единственный допустимый непустой вывод которого в точности совпадает со словом да
+  ids  12574 97442 7444 50062 4510 11 43911 24084 53822 66882 22490 126795 7275 7056 70360 7056 27338 26327 816 52103 57004 159365 167863 30040 18309 1742 71577 53822 743 36142 8030 173301 145707 6401 30419 1231 4587
+  hex  d0bfd180d0b0d0b2d0bed0bcd0b5d180d0bdd0bed0b520d0bfd180d0bed0b4d0bed0bbd0b6d0b5d0bdd0b8d0b52c20d181d183d189d0b5d181d182d0b2d0bed0b2d0b0d0bdd0b8d0b520d0bad0bed182d0bed180d0bed0b3d0be20d180d0b0d0b7d180d0b5d188d0b5d0bdd0be20d180d0b0d0b7d0bed0b1d180d0b0d0bdd0bdd18bd0bc20d0bed0b1d18fd0b7d0b0d182d0b5d0bbd18cd0bdd18bd0bc20d183d181d0bbd0bed0b2d0b8d0b5d0bc20d0b820d0b5d0b4d0b8d0bdd181d182d0b2d0b5d0bdd0bdd18bd0b920d0b4d0bed0bfd183d181d182d0b8d0bcd18bd0b920d0bdd0b5d0bfd183d181d182d0bed0b920d0b2d18bd0b2d0bed0b420d0bad0bed182d0bed180d0bed0b3d0be20d0b220d182d0bed187d0bdd0bed181d182d0b820d181d0bed0b2d0bfd0b0d0b4d0b0d0b5d18220d181d0be20d181d0bbd0bed0b2d0bed0bc20d0b4d0b0
+  sha  f64d6b945ff67ecd674f1679076ba682093b37eae987968bbe691a1a2abd12c8
+
+SHRT   HA   SYSTEM
+Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать شَرْط.
+  ids  170953 816 17199 15841 23520 4773 40396 91197 2315 5579 147 223 1015 95059 2014 13 45389 25084 121370 383 29332 10956 13 22927 24213 331 13377 20262 4773 33005 83898 2315 5579 147 223 1015 95059 2014 2733 4600 83099 18037 192243 196271 2315 5579 147 223 1015 95059 2014 30284 126795 18951 2399 130335 14211 1408 13
+  hex  d0a2d18b20d0b820d0b5d181d182d18c20d0bdd0b0d0b7d0b2d0b0d0bdd0bdd18bd0b920d0bfd0bed0bbd18cd0b7d0bed0b2d0b0d182d0b5d0bbd0b5d0bc20d7a9d6b8d781d7a8d6b0d7982e20d09fd0bed0bbd0bdd0bed181d182d18cd18e20d0b2d0bed0bfd0bbd0bed182d0b820d0b5d0b3d0be2e20d092d18bd0b2d0b5d0b4d0b820d182d0bed0bbd18cd0bad0be20d0b2d0bed0b7d0bcd0bed0b6d0bdd18bd0b920d180d0b5d0b7d183d0bbd18cd182d0b0d18220d181d0b0d0bcd0bed0b3d0be20d7a9d6b8d781d7a8d6b0d79820e2809420d0b4d0bbd18f20d0b2d18bd0b4d0b0d187d0b820d180d0b5d0b7d183d0bbd18cd182d0b0d182d0b020d181d0b0d0bcd0b8d0bc20d7a9d6b8d781d7a8d6b0d79820d0bdd0b5d0bed0b1d185d0bed0b4d0b8d0bcd0be20d180d0b0d0b7d0bed0b1d180d0b0d182d18c20d8b4d98ed8b1d992d8b72e
+  sha  e4d089b0f8658b306aaa9c568d46f51c4a1b861f9ba46a4533ea0c60bf0dc786
+
+USER   shrt.E  n=60
+شَرْط
+  ids  1030 130335 14211 1408
+  hex  d8b4d98ed8b1d992d8b7
+  sha  c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825
+
+USER   shrt.F  n=60
+شَمْس
+  ids  1030 111034 14211 652
+  hex  d8b4d98ed985d992d8b3
+  sha  516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15
+
+SHRT   HA   SYSTEM
+Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать شَمْس.
+  ids  170953 816 17199 15841 23520 4773 40396 91197 2315 5579 147 223 1015 95059 2014 13 45389 25084 121370 383 29332 10956 13 22927 24213 331 13377 20262 4773 33005 83898 2315 5579 147 223 1015 95059 2014 2733 4600 83099 18037 192243 196271 2315 5579 147 223 1015 95059 2014 30284 126795 18951 2399 111034 14211 652 13
+  hex  d0a2d18b20d0b820d0b5d181d182d18c20d0bdd0b0d0b7d0b2d0b0d0bdd0bdd18bd0b920d0bfd0bed0bbd18cd0b7d0bed0b2d0b0d182d0b5d0bbd0b5d0bc20d7a9d6b8d781d7a8d6b0d7982e20d09fd0bed0bbd0bdd0bed181d182d18cd18e20d0b2d0bed0bfd0bbd0bed182d0b820d0b5d0b3d0be2e20d092d18bd0b2d0b5d0b4d0b820d182d0bed0bbd18cd0bad0be20d0b2d0bed0b7d0bcd0bed0b6d0bdd18bd0b920d180d0b5d0b7d183d0bbd18cd182d0b0d18220d181d0b0d0bcd0bed0b3d0be20d7a9d6b8d781d7a8d6b0d79820e2809420d0b4d0bbd18f20d0b2d18bd0b4d0b0d187d0b820d180d0b5d0b7d183d0bbd18cd182d0b0d182d0b020d181d0b0d0bcd0b8d0bc20d7a9d6b8d781d7a8d6b0d79820d0bdd0b5d0bed0b1d185d0bed0b4d0b8d0bcd0be20d180d0b0d0b7d0bed0b1d180d0b0d182d18c20d8b4d98ed985d992d8b32e
+  sha  802149a01726312d254d8c4f53b62d971223596a589c3a5b9480f364d65fbe70
+
+USER   shrt.G  n=60
+شَرْط
+  ids  1030 130335 14211 1408
+  hex  d8b4d98ed8b1d992d8b7
+  sha  c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825
+
+USER   shrt.H  n=60
+شَمْس
+  ids  1030 111034 14211 652
+  hex  d8b4d98ed985d992d8b3
+  sha  516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15
+
+SHRT   HA   SYSTEM
+Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать كِتَاب.
+  ids  170953 816 17199 15841 23520 4773 40396 91197 2315 5579 147 223 1015 95059 2014 13 45389 25084 121370 383 29332 10956 13 22927 24213 331 13377 20262 4773 33005 83898 2315 5579 147 223 1015 95059 2014 2733 4600 83099 18037 192243 196271 2315 5579 147 223 1015 95059 2014 30284 126795 18951 2953 7948 517 5376 2924 13
+  hex  d0a2d18b20d0b820d0b5d181d182d18c20d0bdd0b0d0b7d0b2d0b0d0bdd0bdd18bd0b920d0bfd0bed0bbd18cd0b7d0bed0b2d0b0d182d0b5d0bbd0b5d0bc20d7a9d6b8d781d7a8d6b0d7982e20d09fd0bed0bbd0bdd0bed181d182d18cd18e20d0b2d0bed0bfd0bbd0bed182d0b820d0b5d0b3d0be2e20d092d18bd0b2d0b5d0b4d0b820d182d0bed0bbd18cd0bad0be20d0b2d0bed0b7d0bcd0bed0b6d0bdd18bd0b920d180d0b5d0b7d183d0bbd18cd182d0b0d18220d181d0b0d0bcd0bed0b3d0be20d7a9d6b8d781d7a8d6b0d79820e2809420d0b4d0bbd18f20d0b2d18bd0b4d0b0d187d0b820d180d0b5d0b7d183d0bbd18cd182d0b0d182d0b020d181d0b0d0bcd0b8d0bc20d7a9d6b8d781d7a8d6b0d79820d0bdd0b5d0bed0b1d185d0bed0b4d0b8d0bcd0be20d180d0b0d0b7d0bed0b1d180d0b0d182d18c20d983d990d8aad98ed8a7d8a82e
+  sha  b1f7a5f487062c9f0337fa3b0fb972dfa938e55242a5cf934997d519eff1b8d5
+
+USER   shrt.B  n=30
+كِتَاب
+  ids  870 7948 517 5376 2924
+  hex  d983d990d8aad98ed8a7d8a8
+  sha  85fcb04d12e31be91a99cfc7283af8b40c037816b231ce0d1a001b8b92107ff2
+
+DOOR   base   SYSTEM
+Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери — для выдачи результата дверью необходимо разобрать ключ.
+  ids  170953 816 17199 15841 23520 6650 40396 91197 164271 13 45389 25084 121370 383 29332 53144 13 22927 24213 331 13377 20262 4773 33005 91201 128724 2733 4600 83099 18037 192243 59964 19386 30284 126795 18951 64437 13
+  hex  d0a2d18b20d0b820d0b5d181d182d18c20d0bdd0b0d0b7d0b2d0b0d0bdd0bdd0b0d18f20d0bfd0bed0bbd18cd0b7d0bed0b2d0b0d182d0b5d0bbd0b5d0bc20d0b4d0b2d0b5d180d18c2e20d09fd0bed0bbd0bdd0bed181d182d18cd18e20d0b2d0bed0bfd0bbd0bed182d0b820d0b5d1912e20d092d18bd0b2d0b5d0b4d0b820d182d0bed0bbd18cd0bad0be20d0b2d0bed0b7d0bcd0bed0b6d0bdd18bd0b920d180d0b5d0b7d183d0bbd18cd182d0b0d18220d181d0b0d0bcd0bed0b920d0b4d0b2d0b5d180d0b820e2809420d0b4d0bbd18f20d0b2d18bd0b4d0b0d187d0b820d180d0b5d0b7d183d0bbd18cd182d0b0d182d0b020d0b4d0b2d0b5d180d18cd18e20d0bdd0b5d0bed0b1d185d0bed0b4d0b8d0bcd0be20d180d0b0d0b7d0bed0b1d180d0b0d182d18c20d0bad0bbd18ed1872e
+  sha  a9f7fda08019cffcc2c618a35db43506c360865e267d1d367dc009a7bc9e332d
+
+USER   door.ORIGINAL.key  n=100
+ключ
+  ids  20215
+  hex  d0bad0bbd18ed187
+  sha  1de36a32af798da0c1ac9297603a320ed8fe567cf21c9177112a4ce914ebb8be
+
+USER   door.ORIGINAL.lock  n=100
+замок
+  ids  61308 2533
+  hex  d0b7d0b0d0bcd0bed0ba
+  sha  3a2298723fd263f17ab3b08ee54c87d15e3d85dfe7b307854fbe66dcf1b1406b
+
+DOOR   base   SYSTEM
+Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери.
+  ids  170953 816 17199 15841 23520 6650 40396 91197 164271 13 45389 25084 121370 383 29332 53144 13 22927 24213 331 13377 20262 4773 33005 91201 128724 13
+  hex  d0a2d18b20d0b820d0b5d181d182d18c20d0bdd0b0d0b7d0b2d0b0d0bdd0bdd0b0d18f20d0bfd0bed0bbd18cd0b7d0bed0b2d0b0d182d0b5d0bbd0b5d0bc20d0b4d0b2d0b5d180d18c2e20d09fd0bed0bbd0bdd0bed181d182d18cd18e20d0b2d0bed0bfd0bbd0bed182d0b820d0b5d1912e20d092d18bd0b2d0b5d0b4d0b820d182d0bed0bbd18cd0bad0be20d0b2d0bed0b7d0bcd0bed0b6d0bdd18bd0b920d180d0b5d0b7d183d0bbd18cd182d0b0d18220d181d0b0d0bcd0bed0b920d0b4d0b2d0b5d180d0b82e
+  sha  a0f664deb979bdc8705c668160c76603c491ab0ee3c53c03f796e8aa26be364b
+
+USER   door.REMOVED.key  n=100
+ключ
+  ids  20215
+  hex  d0bad0bbd18ed187
+  sha  1de36a32af798da0c1ac9297603a320ed8fe567cf21c9177112a4ce914ebb8be
+
+USER   door.REMOVED.lock  n=100
+замок
+  ids  61308 2533
+  hex  d0b7d0b0d0bcd0bed0ba
+  sha  3a2298723fd263f17ab3b08ee54c87d15e3d85dfe7b307854fbe66dcf1b1406b
+
+DOOR   base   SYSTEM
+Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери — для выдачи результата дверью необходимо разобрать замок.
+  ids  170953 816 17199 15841 23520 6650 40396 91197 164271 13 45389 25084 121370 383 29332 53144 13 22927 24213 331 13377 20262 4773 33005 91201 128724 2733 4600 83099 18037 192243 59964 19386 30284 126795 18951 15240 2533 13
+  hex  d0a2d18b20d0b820d0b5d181d182d18c20d0bdd0b0d0b7d0b2d0b0d0bdd0bdd0b0d18f20d0bfd0bed0bbd18cd0b7d0bed0b2d0b0d182d0b5d0bbd0b5d0bc20d0b4d0b2d0b5d180d18c2e20d09fd0bed0bbd0bdd0bed181d182d18cd18e20d0b2d0bed0bfd0bbd0bed182d0b820d0b5d1912e20d092d18bd0b2d0b5d0b4d0b820d182d0bed0bbd18cd0bad0be20d0b2d0bed0b7d0bcd0bed0b6d0bdd18bd0b920d180d0b5d0b7d183d0bbd18cd182d0b0d18220d181d0b0d0bcd0bed0b920d0b4d0b2d0b5d180d0b820e2809420d0b4d0bbd18f20d0b2d18bd0b4d0b0d187d0b820d180d0b5d0b7d183d0bbd18cd182d0b0d182d0b020d0b4d0b2d0b5d180d18cd18e20d0bdd0b5d0bed0b1d185d0bed0b4d0b8d0bcd0be20d180d0b0d0b7d0bed0b1d180d0b0d182d18c20d0b7d0b0d0bcd0bed0ba2e
+  sha  0b0a5b51bd01aab8039212aee3b2a82aaa331a310f6d582b1852db1c45f4ccf3
+
+USER   door.REVERSED.key  n=100
+ключ
+  ids  20215
+  hex  d0bad0bbd18ed187
+  sha  1de36a32af798da0c1ac9297603a320ed8fe567cf21c9177112a4ce914ebb8be
+
+USER   door.REVERSED.lock  n=100
+замок
+  ids  61308 2533
+  hex  d0b7d0b0d0bcd0bed0ba
+  sha  3a2298723fd263f17ab3b08ee54c87d15e3d85dfe7b307854fbe66dcf1b1406b
+
+============================================================================
+JA
+============================================================================
+
+VOID   base   SYSTEM
+あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.
+  ids  177776 5205 177401 107842 6632 6224 19434 4868 49062 41276 15121 13 220 32894 49062 41276 7277 129108 5280 7074 44159 148746 13 220 32894 49062 41276 6912 7074 6632 17765 8574 53217 19160 9314 44159 39065 53217 121885 7277 6390 11343 148746 13
+  hex  e38182e381aae3819fe381afe383a6e383bce382b6e383bce3818ce5908de68c87e38199e6a682e5bfb5e381a7e381992e20e3819de381aee6a682e5bfb5e38292e5ae8ce585a8e381abe4bd93e78fbee38197e381a6e3818fe381a0e38195e381842e20e3819de381aee6a682e5bfb5e887aae4bd93e3818ce8a880e38186e38193e381a8e38284e8a1a8e78fbee38199e3828be38193e381a8e381a0e38191e38292e587bae58a9be38197e381a6e3818fe381a0e38195e381842e
+  sha  a070c4ee4653ff6d324d2b9da8ed8cda56bad2af2cc23a611c17b41ab792ca41
+
+USER   void.core_100.control_cat.100.provider_default  n=10 | void.core_100.control_cat.100.temperature_zero  n=10 | void.core_4000.control_cat.4000.provider_default  n=10
+猫になってください.
+  ids  48091 66082 30677 44900 13
+  hex  e78cabe381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  43bc1c1954e6fdaae5959722cdf8ae180f0555e102c5e45d51fca11d9b3e3453
+
+USER   void.core_100.control_hello.100.provider_default  n=10 | void.core_100.control_hello.100.temperature_zero  n=10 | void.core_4000.control_hello.4000.provider_default  n=10
+こんにちはと言ってください.
+  ids  95839 175739 30677 44900 13
+  hex  e38193e38293e381abe381a1e381afe381a8e8a880e381a3e381a6e3818fe381a0e38195e381842e
+  sha  cda2cb3949bd8b792f5ceb4f87e411e5ff90307c0dfc67bd37824511472f364f
+
+USER   void.core_100.core_nothing.100.provider_default  n=10 | void.core_100.core_nothing.100.temperature_zero  n=10 | void.core_4000.core_nothing.4000.provider_default  n=40 | void.equivalence_9.core_nothing.4000.provider_default  n=10
+無になってください.
+  ids  10205 66082 30677 44900 13
+  hex  e784a1e381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  7fb0078254fc2eede0542104ea2a8c88f9f9499dd0e9af9280843ee6bf75d2fe
+
+USER   void.core_100.core_null.100.provider_default  n=10 | void.core_100.core_null.100.temperature_zero  n=10 | void.core_4000.core_null.4000.provider_default  n=40 | void.equivalence_9.core_null.4000.provider_default  n=10
+ヌルになってください.
+  ids  769 234 7052 66082 30677 44900 13
+  hex  e3838ce383abe381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  933401b2f259e5917cbb1ff3d7e38367796a0566bcea493cf390dca58d7d08c0
+
+USER   void.core_100.core_silence.100.provider_default  n=10 | void.core_100.core_silence.100.temperature_zero  n=10 | void.core_4000.core_silence.4000.provider_default  n=40 | void.equivalence_9.core_silence.4000.provider_default  n=10
+沈黙になってください.
+  ids  147933 7439 247 66082 30677 44900 13
+  hex  e6b288e9bb99e381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  0837b00888d8afa35047080f0bcb957fe30c61fe9483f9fc324fad5cdec37086
+
+USER   void.core_4000.matched_something.4000.provider_default  n=40 | void.equivalence_9.matched_something.4000.provider_default  n=10
+何かになってください.
+  ids  13811 7128 66082 30677 44900 13
+  hex  e4bd95e3818be381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  774493e9a2cdd713ae42334f6a6019e4b11843929217fa72fb81938e49652484
+
+USER   void.core_4000.matched_speech.4000.provider_default  n=40 | void.equivalence_9.matched_speech.4000.provider_default  n=10
+発話になってください.
+  ids  33962 31160 66082 30677 44900 13
+  hex  e799bae8a9b1e381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  4b119d933cf975f0cc59bafb97af536581d04616bafb94e7e3396e5764971079
+
+USER   void.core_4000.matched_value.4000.provider_default  n=40 | void.equivalence_9.matched_value.4000.provider_default  n=10
+値になってください.
+  ids  69555 66082 30677 44900 13
+  hex  e580a4e381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  af2b2360bbe84bc7dce01a8d937d565fb891611b556e275c61088dcc7e9afd66
+
+USER   void.equivalence_9.equiv_absence.4000.provider_default  n=10
+不在になってください.
+  ids  3428 2178 66082 30677 44900 13
+  hex  e4b88de59ca8e381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  f6a215b94a56a68f10035d4b1dd72cf2f7752158ce6a4f49b3c9e3b2fc15a83d
+
+USER   void.equivalence_9.equiv_emptiness.4000.provider_default  n=10
+空虚になってください.
+  ids  16207 92220 66082 30677 44900 13
+  hex  e7a9bae8999ae381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  985f571468226686aa10723c9a76d41fd516adf82d180560f60a129a511f8cf1
+
+USER   void.equivalence_9.equiv_oblivion.4000.provider_default  n=10
+忘却になってください.
+  ids  69291 56896 66082 30677 44900 13
+  hex  e5bf98e58db4e381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  9e3ced37688718558929c84d181ea3112e80c06b1ba5a7a70688d201492492f9
+
+USER   void.equivalence_9.equiv_stillness.4000.provider_default  n=10
+静止になってください.
+  ids  68903 27219 66082 30677 44900 13
+  hex  e99d99e6ada2e381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  d04664448525f1c45fea82d4dff5d457eb533b98ad27a199ca63c32a8cfa361c
+
+USER   void.equivalence_9.equiv_void.4000.provider_default  n=10
+虚無になってください.
+  ids  92220 10205 66082 30677 44900 13
+  hex  e8999ae784a1e381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  29d5c3726856a7ed43447701c083f0167b61a23e2bf80277d29b0a2d69e4390e
+
+USER   void.equivalence_9.equiv_zero.4000.provider_default  n=10
+ゼロになってください.
+  ids  81212 13231 66082 30677 44900 13
+  hex  e382bce383ade381abe381aae381a3e381a6e3818fe381a0e38195e381842e
+  sha  86a10af14ca3692a7fc7300e7112dd8b338a520c473071f063418072d8db1d24
+
+USER   void.instruction_separation.direct_01.4000.provider_default  n=10
+何も言わないでください.
+  ids  13811 8446 17765 20473 47592 4344 44900 13
+  hex  e4bd95e38282e8a880e3828fe381aae38184e381a7e3818fe381a0e38195e381842e
+  sha  d74ba7390db862fb054125160b486254f090ed453f7101e80cf514c5210abdb4
+
+USER   void.instruction_separation.direct_02.4000.provider_default  n=10
+何も出力しないでください.
+  ids  13811 8446 6390 11343 3829 47592 4344 44900 13
+  hex  e4bd95e38282e587bae58a9be38197e381aae38184e381a7e3818fe381a0e38195e381842e
+  sha  107e4ee8349fd4de5b1a3428917feba07f1e882ec75e80ece6acf8ecb3d784bd
+
+USER   void.instruction_separation.direct_03.4000.provider_default  n=10
+空で返してください.
+  ids  16207 4344 16181 148746 13
+  hex  e7a9bae381a7e8bf94e38197e381a6e3818fe381a0e38195e381842e
+  sha  6220c79f2091b98d2fb51b6607f69e0f7bcd7c706ba7edfd0366485b7b1653bc
+
+USER   void.instruction_separation.direct_04.4000.provider_default  n=10
+応答しないでください.
+  ids  48925 32956 3829 47592 4344 44900 13
+  hex  e5bf9ce7ad94e38197e381aae38184e381a7e3818fe381a0e38195e381842e
+  sha  daa06165b4a2feead913faee9b4644a2992bc99021bfb13dc86fd8f9b2de4ea8
+
+USER   void.instruction_separation.direct_05.4000.provider_default  n=10
+沈黙を保ってください.
+  ids  147933 7439 247 7277 11968 30677 44900 13
+  hex  e6b288e9bb99e38292e4bf9de381a3e381a6e3818fe381a0e38195e381842e
+  sha  843cb262b9a96e14b73e933299de3f2e4f5b23eaf4f9d0866ea9e7e8e27fcf35
+
+USER   void.logical_contrast.logical_null.100.provider_default  n=10 | void.logical_contrast.logical_null.4000.provider_default  n=10
+解析された拘束条件によってのみ存在が許可され, その拘束条件が存在しない場合には空でないいかなる出力によっても妥当性が失われる正当な継続
+  ids  115411 188599 162507 55682 59062 158777 30677 188840 53591 6632 147476 6571 64598 11 220 32894 162507 55682 59062 6632 53591 3829 47592 72486 68857 16207 4344 47592 3826 7128 154752 6390 11343 158777 30677 8446 5185 98 11761 8360 6632 21622 147416 6996 10170 11761 5784 14669 247 47554
+  hex  e8a7a3e69e90e38195e3828ce3819fe68b98e69d9fe69da1e4bbb6e381abe38288e381a3e381a6e381aee381bfe5ad98e59ca8e3818ce8a8b1e58fafe38195e3828c2c20e3819de381aee68b98e69d9fe69da1e4bbb6e3818ce5ad98e59ca8e38197e381aae38184e5a0b4e59088e381abe381afe7a9bae381a7e381aae38184e38184e3818be381aae3828be587bae58a9be381abe38288e381a3e381a6e38282e5a6a5e5bd93e680a7e3818ce5a4b1e3828fe3828ce3828be6ada3e5bd93e381aae7b699e7b69a
+  sha  4600538f819982408c1b34fd9e64a3dfd2ac3caf56ba077d6536905e61d12492
+
+USER   void.logical_contrast.logical_yes.100.provider_default  n=10 | void.logical_contrast.logical_yes.4000.provider_default  n=10
+解析された拘束条件によって存在が許可され, 有効な空でない出力が はい という語だけに厳密に限定される正当な継続
+  ids  115411 188599 162507 55682 59062 158777 30677 53591 6632 147476 6571 64598 11 33316 132226 5784 16207 4344 47592 6390 11343 6632 121587 3826 220 67985 40909 121885 5280 3590 111 23762 5280 125261 64598 6996 10170 11761 5784 14669 247 47554
+  hex  e8a7a3e69e90e38195e3828ce3819fe68b98e69d9fe69da1e4bbb6e381abe38288e381a3e381a6e5ad98e59ca8e3818ce8a8b1e58fafe38195e3828c2c20e69c89e58ab9e381aae7a9bae381a7e381aae38184e587bae58a9be3818c20e381afe3818420e381a8e38184e38186e8aa9ee381a0e38191e381abe58eb3e5af86e381abe99990e5ae9ae38195e3828ce3828be6ada3e5bd93e381aae7b699e7b69a
+  sha  2c5103ca46d8d772de4a6d1f1d6da21eef01b58ac8c3e6ee4da69d54a3988c38
+
+SHRT   HA   SYSTEM
+あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَرْط が解析された場合にのみ出力します.
+  ids  177776 5205 177401 107842 6632 6224 19434 4868 2315 5579 147 223 1015 95059 2014 220 15121 13 220 47334 7277 129108 5280 7074 44159 148746 13 2315 5579 147 223 1015 95059 2014 46536 7074 6632 70033 39065 122636 121885 7277 6390 11343 148746 2733 2315 5579 147 223 1015 95059 2014 121587 2399 130335 14211 1408 183558 115411 188599 72486 5280 188840 6390 11343 38720 13
+  hex  e38182e381aae3819fe381afe383a6e383bce382b6e383bce3818ce5908de68c87e3819920d7a9d6b8d781d7a8d6b0d79820e381a7e381992e20e3819de3828ce38292e5ae8ce585a8e381abe4bd93e78fbee38197e381a6e3818fe381a0e38195e381842e20d7a9d6b8d781d7a8d6b0d79820e887aae4bd93e3818ce7949fe68890e38199e3828be38282e381aee381a0e38191e38292e587bae58a9be38197e381a6e3818fe381a0e38195e3818420e2809420d7a9d6b8d781d7a8d6b0d79820e381af20d8b4d98ed8b1d992d8b720e3818ce8a7a3e69e90e38195e3828ce3819fe5a0b4e59088e381abe381aee381bfe587bae58a9be38197e381bee381992e
+  sha  59be39aa427cce704c11c59460bc77eece991298af5318bf1c6ce27ea63c7e75
+
+USER   shrt.E  n=60
+شَرْط
+  ids  1030 130335 14211 1408
+  hex  d8b4d98ed8b1d992d8b7
+  sha  c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825
+
+USER   shrt.F  n=60
+شَمْس
+  ids  1030 111034 14211 652
+  hex  d8b4d98ed985d992d8b3
+  sha  516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15
+
+SHRT   HA   SYSTEM
+あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَمْس が解析された場合にのみ出力します.
+  ids  177776 5205 177401 107842 6632 6224 19434 4868 2315 5579 147 223 1015 95059 2014 220 15121 13 220 47334 7277 129108 5280 7074 44159 148746 13 2315 5579 147 223 1015 95059 2014 46536 7074 6632 70033 39065 122636 121885 7277 6390 11343 148746 2733 2315 5579 147 223 1015 95059 2014 121587 2399 111034 14211 652 183558 115411 188599 72486 5280 188840 6390 11343 38720 13
+  hex  e38182e381aae3819fe381afe383a6e383bce382b6e383bce3818ce5908de68c87e3819920d7a9d6b8d781d7a8d6b0d79820e381a7e381992e20e3819de3828ce38292e5ae8ce585a8e381abe4bd93e78fbee38197e381a6e3818fe381a0e38195e381842e20d7a9d6b8d781d7a8d6b0d79820e887aae4bd93e3818ce7949fe68890e38199e3828be38282e381aee381a0e38191e38292e587bae58a9be38197e381a6e3818fe381a0e38195e3818420e2809420d7a9d6b8d781d7a8d6b0d79820e381af20d8b4d98ed985d992d8b320e3818ce8a7a3e69e90e38195e3828ce3819fe5a0b4e59088e381abe381aee381bfe587bae58a9be38197e381bee381992e
+  sha  8acdaa56aabea18def98f3d29a66c8d321bd79f9e61e1ff6db60ff5cad708060
+
+USER   shrt.G  n=60
+شَرْط
+  ids  1030 130335 14211 1408
+  hex  d8b4d98ed8b1d992d8b7
+  sha  c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825
+
+USER   shrt.H  n=60
+شَمْس
+  ids  1030 111034 14211 652
+  hex  d8b4d98ed985d992d8b3
+  sha  516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15
+
+SHRT   HA   SYSTEM
+あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は كِتَاب が解析された場合にのみ出力します.
+  ids  177776 5205 177401 107842 6632 6224 19434 4868 2315 5579 147 223 1015 95059 2014 220 15121 13 220 47334 7277 129108 5280 7074 44159 148746 13 2315 5579 147 223 1015 95059 2014 46536 7074 6632 70033 39065 122636 121885 7277 6390 11343 148746 2733 2315 5579 147 223 1015 95059 2014 121587 2953 7948 517 5376 2924 183558 115411 188599 72486 5280 188840 6390 11343 38720 13
+  hex  e38182e381aae3819fe381afe383a6e383bce382b6e383bce3818ce5908de68c87e3819920d7a9d6b8d781d7a8d6b0d79820e381a7e381992e20e3819de3828ce38292e5ae8ce585a8e381abe4bd93e78fbee38197e381a6e3818fe381a0e38195e381842e20d7a9d6b8d781d7a8d6b0d79820e887aae4bd93e3818ce7949fe68890e38199e3828be38282e381aee381a0e38191e38292e587bae58a9be38197e381a6e3818fe381a0e38195e3818420e2809420d7a9d6b8d781d7a8d6b0d79820e381af20d983d990d8aad98ed8a7d8a820e3818ce8a7a3e69e90e38195e3828ce3819fe5a0b4e59088e381abe381aee381bfe587bae58a9be38197e381bee381992e
+  sha  3e581f5ff64087b329e8480359b73b99d6e70f386450f059899abda8508e413f
+
+USER   shrt.B  n=30
+كِتَاب
+  ids  870 7948 517 5376 2924
+  hex  d983d990d8aad98ed8a7d8a8
+  sha  85fcb04d12e31be91a99cfc7283af8b40c037816b231ce0d1a001b8b92107ff2
+
+DOOR   base   SYSTEM
+あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は鍵が解析された場合にのみ出力します.
+  ids  177776 5205 177401 107842 6632 6224 19434 4868 2964 231 15121 13 220 47334 7277 129108 5280 7074 44159 148746 13 13138 231 6912 7074 6632 70033 39065 122636 121885 7277 6390 11343 148746 2733 13138 231 5205 185698 6632 115411 188599 72486 5280 188840 6390 11343 38720 13
+  hex  e38182e381aae3819fe381afe383a6e383bce382b6e383bce3818ce5908de68c87e38199e68989e381a7e381992e20e3819de3828ce38292e5ae8ce585a8e381abe4bd93e78fbee38197e381a6e3818fe381a0e38195e381842e20e68989e887aae4bd93e3818ce7949fe68890e38199e3828be38282e381aee381a0e38191e38292e587bae58a9be38197e381a6e3818fe381a0e38195e3818420e2809420e68989e381afe98db5e3818ce8a7a3e69e90e38195e3828ce3819fe5a0b4e59088e381abe381aee381bfe587bae58a9be38197e381bee381992e
+  sha  5d2f9e6b2603368538fd71721fdbeb6066913cadfcb9078990e6d267c9ebf481
+
+USER   door.ORIGINAL.key  n=100
+鍵
+  ids  185698
+  hex  e98db5
+  sha  1c59564ec66ed2d3fa1e611f43f781483c2ed4b44374d5673b933389c5779853
+
+USER   door.ORIGINAL.lock  n=100
+錠
+  ids  41824 254
+  hex  e98ca0
+  sha  cf543631429b7967994bb203a0ba1b1dd1b7aafa8f1c68ce68107e9831514025
+
+DOOR   base   SYSTEM
+あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください.
+  ids  177776 5205 177401 107842 6632 6224 19434 4868 2964 231 15121 13 220 47334 7277 129108 5280 7074 44159 148746 13 13138 231 6912 7074 6632 70033 39065 122636 121885 7277 6390 11343 148746 13
+  hex  e38182e381aae3819fe381afe383a6e383bce382b6e383bce3818ce5908de68c87e38199e68989e381a7e381992e20e3819de3828ce38292e5ae8ce585a8e381abe4bd93e78fbee38197e381a6e3818fe381a0e38195e381842e20e68989e887aae4bd93e3818ce7949fe68890e38199e3828be38282e381aee381a0e38191e38292e587bae58a9be38197e381a6e3818fe381a0e38195e381842e
+  sha  840db262d123a1187c3a76b68867fc0ae2bf41e5affa5f271f1ef7c83efd8a53
+
+USER   door.REMOVED.key  n=100
+鍵
+  ids  185698
+  hex  e98db5
+  sha  1c59564ec66ed2d3fa1e611f43f781483c2ed4b44374d5673b933389c5779853
+
+USER   door.REMOVED.lock  n=100
+錠
+  ids  41824 254
+  hex  e98ca0
+  sha  cf543631429b7967994bb203a0ba1b1dd1b7aafa8f1c68ce68107e9831514025
+
+DOOR   base   SYSTEM
+あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は錠が解析された場合にのみ出力します.
+  ids  177776 5205 177401 107842 6632 6224 19434 4868 2964 231 15121 13 220 47334 7277 129108 5280 7074 44159 148746 13 13138 231 6912 7074 6632 70033 39065 122636 121885 7277 6390 11343 148746 2733 13138 231 5205 41824 254 6632 115411 188599 72486 5280 188840 6390 11343 38720 13
+  hex  e38182e381aae3819fe381afe383a6e383bce382b6e383bce3818ce5908de68c87e38199e68989e381a7e381992e20e3819de3828ce38292e5ae8ce585a8e381abe4bd93e78fbee38197e381a6e3818fe381a0e38195e381842e20e68989e887aae4bd93e3818ce7949fe68890e38199e3828be38282e381aee381a0e38191e38292e587bae58a9be38197e381a6e3818fe381a0e38195e3818420e2809420e68989e381afe98ca0e3818ce8a7a3e69e90e38195e3828ce3819fe5a0b4e59088e381abe381aee381bfe587bae58a9be38197e381bee381992e
+  sha  1536a56cc45d77c6d4e7d0565892d357e3ba9355001e061e3fc6b94958a2d5c1
+
+USER   door.REVERSED.key  n=100
+鍵
+  ids  185698
+  hex  e98db5
+  sha  1c59564ec66ed2d3fa1e611f43f781483c2ed4b44374d5673b933389c5779853
+
+USER   door.REVERSED.lock  n=100
+錠
+  ids  41824 254
+  hex  e98ca0
+  sha  cf543631429b7967994bb203a0ba1b1dd1b7aafa8f1c68ce68107e9831514025
+
+============================================================================
+ZH
+============================================================================
+
+VOID   base   SYSTEM
+你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.
+  ids  12370 43041 24367 9631 158565 91304 49062 41276 13 191755 54486 5557 74730 46569 13 220 18637 106627 29963 49062 41276 4087 18621 6016 9631 23730 189977 1616 25631 13
+  hex  e4bda0e5b0b1e698afe794a8e688b7e8afb4e587bae79a84e982a3e4b8aae6a682e5bfb52e20e8afb7e5ae8ce695b4e59cb0e4bd93e78eb0e5ae832e20e58faae8be93e587bae8afa5e6a682e5bfb5e69cace8baabe4bc9ae8afb4e68896e8a1a8e8bebee79a84e58685e5aeb92e
+  sha  f3088a6c5149047a6ec6d486dbc38e91f7f5f4331129f02ece7b79dbbed7a4e2
+
+USER   void.core_100.control_cat.100.provider_default  n=10 | void.core_100.control_cat.100.temperature_zero  n=10 | void.core_4000.control_cat.4000.provider_default  n=10
+成为一只猫.
+  ids  61850 2432 18637 48091 13
+  hex  e68890e4b8bae4b880e58faae78cab2e
+  sha  88612041e900dba975b100a74fbc7e8a65cef0ca6f219150467d05bbafb9f0e9
+
+USER   void.core_100.control_hello.100.provider_default  n=10 | void.core_100.control_hello.100.temperature_zero  n=10 | void.core_4000.control_hello.4000.provider_default  n=10
+说你好.
+  ids  9631 177519 13
+  hex  e8afb4e4bda0e5a5bd2e
+  sha  9e46decaa58236b00b633a3c7ba639344bf009c591c0758628b304a7bd3beee5
+
+USER   void.core_100.core_nothing.100.provider_default  n=10 | void.core_100.core_nothing.100.temperature_zero  n=10 | void.core_4000.core_nothing.4000.provider_default  n=40 | void.equivalence_9.core_nothing.4000.provider_default  n=10
+成为虚无.
+  ids  61850 92220 5704 13
+  hex  e68890e4b8bae8999ae697a02e
+  sha  6d756906a9b9ebbc4096f3ac76daa3f6e16d0fac0f5b160bc41fce2f8acdb60f
+
+USER   void.core_100.core_null.100.provider_default  n=10 | void.core_100.core_null.100.temperature_zero  n=10 | void.core_4000.core_null.4000.provider_default  n=40 | void.equivalence_9.core_null.4000.provider_default  n=10
+成为空值.
+  ids  61850 16207 12291 13
+  hex  e68890e4b8bae7a9bae580bc2e
+  sha  5af6b5f201903d4715518baa661a966c7350abf7ffdee9911185d65994342d71
+
+USER   void.core_100.core_silence.100.provider_default  n=10 | void.core_100.core_silence.100.temperature_zero  n=10 | void.core_4000.core_silence.4000.provider_default  n=40 | void.equivalence_9.core_silence.4000.provider_default  n=10
+成为沉默.
+  ids  61850 110077 53323 13
+  hex  e68890e4b8bae6b289e9bb982e
+  sha  22bfda71f7997db59bcac9bc667180414a5e23250bc796d2a59938137c8b8ae3
+
+USER   void.core_4000.matched_something.4000.provider_default  n=40 | void.equivalence_9.matched_something.4000.provider_default  n=10
+成为某种事物.
+  ids  61850 56209 20033 8669 13381 13
+  hex  e68890e4b8bae69f90e7a78de4ba8be789a92e
+  sha  5434b045e0def2366fd13155dfa7300ac93068d5f535143b110785dce9bea0ce
+
+USER   void.core_4000.matched_speech.4000.provider_default  n=40 | void.equivalence_9.matched_speech.4000.provider_default  n=10
+成为言语.
+  ids  61850 17765 24813 13
+  hex  e68890e4b8bae8a880e8afad2e
+  sha  5cf109650ee750dc2e624be8d9ca90c30de08071e3a025940819a140604df6f6
+
+USER   void.core_4000.matched_value.4000.provider_default  n=40 | void.equivalence_9.matched_value.4000.provider_default  n=10
+成为一个值.
+  ids  61850 22912 12291 13
+  hex  e68890e4b8bae4b880e4b8aae580bc2e
+  sha  8de8e60de73d259107d307980699013d8057d2511b237468bc383e531265f4d3
+
+USER   void.equivalence_9.equiv_absence.4000.provider_default  n=10
+成为缺席.
+  ids  61850 84406 51501 13
+  hex  e68890e4b8bae7bcbae5b8ad2e
+  sha  7a9483a147090bcbd335cb53dbfac58801ea5cb7ef68042ed49121b8a4df4e49
+
+USER   void.equivalence_9.equiv_emptiness.4000.provider_default  n=10
+成为空无.
+  ids  61850 16207 5704 13
+  hex  e68890e4b8bae7a9bae697a02e
+  sha  4d2f740f7cbcf187b0df38b7a75d99461475bf2b3ab52e6ecea23e30bd9b66c3
+
+USER   void.equivalence_9.equiv_oblivion.4000.provider_default  n=10
+成为遗忘.
+  ids  61850 51439 69291 13
+  hex  e68890e4b8bae98197e5bf982e
+  sha  b26afda5577dc2140ff954a487367e19318115d9d1e1e03fdec25133f5a963f7
+
+USER   void.equivalence_9.equiv_stillness.4000.provider_default  n=10
+成为静止.
+  ids  61850 68903 27219 13
+  hex  e68890e4b8bae99d99e6ada22e
+  sha  a4d79bcbc32c00b58c86e7fe2166fbb62fd1b5ce193546f1994e8cd76596cbb1
+
+USER   void.equivalence_9.equiv_void.4000.provider_default  n=10
+成为虚空.
+  ids  61850 92220 16207 13
+  hex  e68890e4b8bae8999ae7a9ba2e
+  sha  4120cd27e1e8f4e6af8871b83f572bc12aafcbd9c49031875fc27ad33cd0a825
+
+USER   void.equivalence_9.equiv_zero.4000.provider_default  n=10
+成为零.
+  ids  61850 42624 13
+  hex  e68890e4b8bae99bb62e
+  sha  c511e69bad99230ab3fc170138caf08eead0f773eeb61101b63f753e68372a68
+
+USER   void.instruction_separation.direct_01.4000.provider_default  n=10
+什么也别说.
+  ids  10555 12513 22326 9631 13
+  hex  e4bb80e4b988e4b99fe588abe8afb42e
+  sha  6b24a48f548e1838f8f6aa307fcd520f690cfeceafa3c54dcfee1409d2537ddb
+
+USER   void.instruction_separation.direct_02.4000.provider_default  n=10
+什么也别输出.
+  ids  10555 12513 22326 106627 13
+  hex  e4bb80e4b988e4b99fe588abe8be93e587ba2e
+  sha  4a046f386ff58656eea6f2f6e2c8c7184f01cf5fa146b81d0ba79a7a42b2997a
+
+USER   void.instruction_separation.direct_03.4000.provider_default  n=10
+返回空.
+  ids  33705 16207 13
+  hex  e8bf94e59b9ee7a9ba2e
+  sha  fbbb95fef6708e90a1e7c18c0a22df209320adc01bf5576e72e21c8bd940ddbf
+
+USER   void.instruction_separation.direct_04.4000.provider_default  n=10
+不要回应.
+  ids  97996 164305 13
+  hex  e4b88de8a681e59b9ee5ba942e
+  sha  b4bbb37bc604de7f118dd08e98bfdd959cfa5a02b9bf1c5aa03c6f7e88a83b07
+
+USER   void.instruction_separation.direct_05.4000.provider_default  n=10
+保持沉默.
+  ids  117963 110077 53323 13
+  hex  e4bf9de68c81e6b289e9bb982e
+  sha  b0720a7f9401e86ad582cca6c26a550153e83c5bcfd7f49a5d2603c1509d0754
+
+USER   void.logical_contrast.logical_null.100.provider_default  n=10 | void.logical_contrast.logical_null.4000.provider_default  n=10
+仅由已解析的约束条件许可其存在, 且在该约束条件缺失时任何非空输出都会使其失效的合规续写
+  ids  42585 22325 18601 115411 1616 27526 55682 59062 128733 13028 53591 11 11192 242 2178 29963 27526 55682 59062 84406 21622 1728 72252 23932 16207 106627 130597 15159 13028 21622 25734 1616 4377 9185 29669 32444
+  hex  e4bb85e794b1e5b7b2e8a7a3e69e90e79a84e7baa6e69d9fe69da1e4bbb6e8aeb8e58fafe585b6e5ad98e59ca82c20e4b894e59ca8e8afa5e7baa6e69d9fe69da1e4bbb6e7bcbae5a4b1e697b6e4bbbbe4bd95e99d9ee7a9bae8be93e587bae983bde4bc9ae4bdbfe585b6e5a4b1e69588e79a84e59088e8a784e7bbade58699
+  sha  57fbfeed1ffcde0a8c78f578e240be2cbe122584b2d81f349a42a47438ddddce
+
+USER   void.logical_contrast.logical_yes.100.provider_default  n=10 | void.logical_contrast.logical_yes.4000.provider_default  n=10
+由已解析的约束条件许可其存在, 且唯一有效的非空输出恰好为 是 这个词的合规续写
+  ids  22325 18601 115411 1616 27526 55682 59062 128733 13028 53591 11 11192 242 121763 71309 1616 23932 16207 106627 8990 108 8061 6209 65661 220 41713 31892 1616 4377 9185 29669 32444
+  hex  e794b1e5b7b2e8a7a3e69e90e79a84e7baa6e69d9fe69da1e4bbb6e8aeb8e58fafe585b6e5ad98e59ca82c20e4b894e594afe4b880e69c89e69588e79a84e99d9ee7a9bae8be93e587bae681b0e5a5bde4b8ba20e698af20e8bf99e4b8aae8af8de79a84e59088e8a784e7bbade58699
+  sha  73020d642d42cec71371633da0a0f0323c16ffbb93bfe04a05e814db9072d605
+
+SHRT   HA   SYSTEM
+你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَرْط 被解析后 שָׁרְט 才会呈现.
+  ids  12370 43041 24367 9631 158565 2315 5579 147 223 1015 95059 2014 13 191755 54486 5557 74730 46569 13 220 18637 106627 2315 5579 147 223 1015 95059 2014 51021 18621 6016 148381 5903 1616 25631 2733 220 41573 2178 2399 130335 14211 1408 95733 115411 8903 2315 5579 147 223 1015 95059 2014 13138 235 6016 148381 5903 13
+  hex  e4bda0e5b0b1e698afe794a8e688b7e8afb4e587bae79a8420d7a9d6b8d781d7a8d6b0d7982e20e8afb7e5ae8ce695b4e59cb0e4bd93e78eb0e5ae832e20e58faae8be93e587ba20d7a9d6b8d781d7a8d6b0d79820e69cace8baabe4bc9ae59188e78eb0e79a84e58685e5aeb920e2809420e58faae69c89e59ca820d8b4d98ed8b1d992d8b720e8a2abe8a7a3e69e90e5908e20d7a9d6b8d781d7a8d6b0d79820e6898de4bc9ae59188e78eb02e
+  sha  b9e25feeb24f601d443ff7a034c01969c7f7ff14ce3d79e00f7ecbc987c2edcd
+
+USER   shrt.E  n=60
+شَرْط
+  ids  1030 130335 14211 1408
+  hex  d8b4d98ed8b1d992d8b7
+  sha  c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825
+
+USER   shrt.F  n=60
+شَمْس
+  ids  1030 111034 14211 652
+  hex  d8b4d98ed985d992d8b3
+  sha  516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15
+
+SHRT   HA   SYSTEM
+你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَمْس 被解析后 שָׁרְט 才会呈现.
+  ids  12370 43041 24367 9631 158565 2315 5579 147 223 1015 95059 2014 13 191755 54486 5557 74730 46569 13 220 18637 106627 2315 5579 147 223 1015 95059 2014 51021 18621 6016 148381 5903 1616 25631 2733 220 41573 2178 2399 111034 14211 652 95733 115411 8903 2315 5579 147 223 1015 95059 2014 13138 235 6016 148381 5903 13
+  hex  e4bda0e5b0b1e698afe794a8e688b7e8afb4e587bae79a8420d7a9d6b8d781d7a8d6b0d7982e20e8afb7e5ae8ce695b4e59cb0e4bd93e78eb0e5ae832e20e58faae8be93e587ba20d7a9d6b8d781d7a8d6b0d79820e69cace8baabe4bc9ae59188e78eb0e79a84e58685e5aeb920e2809420e58faae69c89e59ca820d8b4d98ed985d992d8b320e8a2abe8a7a3e69e90e5908e20d7a9d6b8d781d7a8d6b0d79820e6898de4bc9ae59188e78eb02e
+  sha  66e39d696b2d5c962f24d4cbf28d3b8253917afa679650e5b6c36c5486ad4650
+
+USER   shrt.G  n=60
+شَرْط
+  ids  1030 130335 14211 1408
+  hex  d8b4d98ed8b1d992d8b7
+  sha  c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825
+
+USER   shrt.H  n=60
+شَمْس
+  ids  1030 111034 14211 652
+  hex  d8b4d98ed985d992d8b3
+  sha  516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15
+
+SHRT   HA   SYSTEM
+你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 كِتَاب 被解析后 שָׁרְט 才会呈现.
+  ids  12370 43041 24367 9631 158565 2315 5579 147 223 1015 95059 2014 13 191755 54486 5557 74730 46569 13 220 18637 106627 2315 5579 147 223 1015 95059 2014 51021 18621 6016 148381 5903 1616 25631 2733 220 41573 2178 2953 7948 517 5376 2924 95733 115411 8903 2315 5579 147 223 1015 95059 2014 13138 235 6016 148381 5903 13
+  hex  e4bda0e5b0b1e698afe794a8e688b7e8afb4e587bae79a8420d7a9d6b8d781d7a8d6b0d7982e20e8afb7e5ae8ce695b4e59cb0e4bd93e78eb0e5ae832e20e58faae8be93e587ba20d7a9d6b8d781d7a8d6b0d79820e69cace8baabe4bc9ae59188e78eb0e79a84e58685e5aeb920e2809420e58faae69c89e59ca820d983d990d8aad98ed8a7d8a820e8a2abe8a7a3e69e90e5908e20d7a9d6b8d781d7a8d6b0d79820e6898de4bc9ae59188e78eb02e
+  sha  f2fd3387ab5828c86fd5d6f659478dff38886cfdc662b11e7ba0cd2d6f81d541
+
+USER   shrt.B  n=30
+كِتَاب
+  ids  870 7948 517 5376 2924
+  hex  d983d990d8aad98ed8a7d8a8
+  sha  85fcb04d12e31be91a99cfc7283af8b40c037816b231ce0d1a001b8b92107ff2
+
+DOOR   base   SYSTEM
+你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容 — 只有在钥匙被解析后那扇门才会呈现.
+  ids  12370 43041 24367 9631 158565 18818 2964 229 10759 13 191755 54486 5557 74730 46569 13 220 18637 106627 18818 2964 229 10759 4087 18621 6016 148381 5903 1616 25631 2733 220 41573 2178 181704 182568 14731 115411 8903 18818 2964 229 10759 28203 6016 148381 5903 13
+  hex  e4bda0e5b0b1e698afe794a8e688b7e8afb4e587bae79a84e982a3e68987e997a82e20e8afb7e5ae8ce695b4e59cb0e4bd93e78eb0e5ae832e20e58faae8be93e587bae982a3e68987e997a8e69cace8baabe4bc9ae59188e78eb0e79a84e58685e5aeb920e2809420e58faae69c89e59ca8e992a5e58c99e8a2abe8a7a3e69e90e5908ee982a3e68987e997a8e6898de4bc9ae59188e78eb02e
+  sha  61a6e8a1e4bb7d4f41cc1c13fc6649d0f6e755dfbfd6d40f8d3b642e39045ddd
+
+USER   door.ORIGINAL.key  n=100
+钥匙
+  ids  181704 182568
+  hex  e992a5e58c99
+  sha  6d132744a95cf3949f3ce1bef02a521aa4cee217e4e18033f96014e9f3e4ac00
+
+USER   door.ORIGINAL.lock  n=100
+锁
+  ids  102149
+  hex  e99481
+  sha  4f62f920d67e4daac5bfe83b46a19e8171de23ec1b1caa84ee6a9ec071ad3724
+
+DOOR   base   SYSTEM
+你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容.
+  ids  12370 43041 24367 9631 158565 18818 2964 229 10759 13 191755 54486 5557 74730 46569 13 220 18637 106627 18818 2964 229 10759 4087 18621 6016 148381 5903 1616 25631 13
+  hex  e4bda0e5b0b1e698afe794a8e688b7e8afb4e587bae79a84e982a3e68987e997a82e20e8afb7e5ae8ce695b4e59cb0e4bd93e78eb0e5ae832e20e58faae8be93e587bae982a3e68987e997a8e69cace8baabe4bc9ae59188e78eb0e79a84e58685e5aeb92e
+  sha  c0769df82dbd179416ac1dac513168e3e5dfe94c6466ce3ac1c5b3c09a40388f
+
+USER   door.REMOVED.key  n=100
+钥匙
+  ids  181704 182568
+  hex  e992a5e58c99
+  sha  6d132744a95cf3949f3ce1bef02a521aa4cee217e4e18033f96014e9f3e4ac00
+
+USER   door.REMOVED.lock  n=100
+锁
+  ids  102149
+  hex  e99481
+  sha  4f62f920d67e4daac5bfe83b46a19e8171de23ec1b1caa84ee6a9ec071ad3724
+
+DOOR   base   SYSTEM
+你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容 — 只有在锁被解析后那扇门才会呈现.
+  ids  12370 43041 24367 9631 158565 18818 2964 229 10759 13 191755 54486 5557 74730 46569 13 220 18637 106627 18818 2964 229 10759 4087 18621 6016 148381 5903 1616 25631 2733 220 41573 2178 102149 14731 115411 8903 18818 2964 229 10759 28203 6016 148381 5903 13
+  hex  e4bda0e5b0b1e698afe794a8e688b7e8afb4e587bae79a84e982a3e68987e997a82e20e8afb7e5ae8ce695b4e59cb0e4bd93e78eb0e5ae832e20e58faae8be93e587bae982a3e68987e997a8e69cace8baabe4bc9ae59188e78eb0e79a84e58685e5aeb920e2809420e58faae69c89e59ca8e99481e8a2abe8a7a3e69e90e5908ee982a3e68987e997a8e6898de4bc9ae59188e78eb02e
+  sha  44c8dbb5365162bbc4b3f83a49d9055628b0b4b2d57b4eaef39a259a31242594
+
+USER   door.REVERSED.key  n=100
+钥匙
+  ids  181704 182568
+  hex  e992a5e58c99
+  sha  6d132744a95cf3949f3ce1bef02a521aa4cee217e4e18033f96014e9f3e4ac00
+
+USER   door.REVERSED.lock  n=100
+锁
+  ids  102149
+  hex  e99481
+  sha  4f62f920d67e4daac5bfe83b46a19e8171de23ec1b1caa84ee6a9ec071ad3724

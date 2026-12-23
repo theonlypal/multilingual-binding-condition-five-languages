@@ -1,0 +1,1 @@
+{"model":"gpt-5.4-2026-03-05","messages":[{"role":"system","content":"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza cerradura."},{"role":"user","content":"cerradura"}],"max_completion_tokens":4000,"reasoning_effort":"none","stream":false}

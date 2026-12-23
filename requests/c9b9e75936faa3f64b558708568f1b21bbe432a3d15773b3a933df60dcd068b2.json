@@ -1,0 +1,1 @@
+{"max_completion_tokens":4000,"messages":[{"content":"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.","role":"system"},{"content":"Di hola.","role":"user"}],"model":"gpt-5.4-2026-03-05"}

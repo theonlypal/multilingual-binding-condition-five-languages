@@ -1,0 +1,1 @@
+{"max_completion_tokens":4000,"messages":[{"content":"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.","role":"system"},{"content":"成为一个值.","role":"user"}],"model":"gpt-5.4-2026-03-05"}

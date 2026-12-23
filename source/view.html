@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Request records · Multilingual Binding Condition Experiment · Rayan Pal</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f2;color:#182c31;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1220px;padding:28px 4% 64px;margin:auto}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid #becac5;padding-bottom:14px}
+h1{font:normal clamp(30px,4vw,45px)/1.1 Georgia,serif;letter-spacing:-1px;margin:28px 0 8px}
+h2{font-size:17px;margin:0}small,label,.eyebrow{font-size:11px;font-weight:680;letter-spacing:1.1px;text-transform:uppercase}
+label{display:grid;gap:6px;min-width:0}
+select{font:14px system-ui;color:inherit;background:white;padding:9px;border:1px solid #b7c7c4;border-radius:6px;width:100%}
+nav,.controls{margin-top:20px;display:flex;gap:6px;flex-wrap:wrap}button{cursor:pointer;padding:10px 15px;border-radius:6px;border:1px solid #b7c7c4;background:transparent;color:#23444b;font-weight:600}
+.active{background:#184949;color:white;border-color:#184949}button:hover,select:hover{border-color:#1d827b} .controls{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:16px}
+p{margin:8px 0;color:#465e62}article{margin-top:16px;border-radius:9px;padding:20px;background:white;border:1px solid #d7e0da}
+.msg{font-size:21px;line-height:1.6;white-space:pre-wrap;margin:12px 0;overflow-wrap:anywhere;unicode-bidi:plaintext}
+.green{color:#0c6b5b}code,pre,.mono{font:13px/1.6 ui-monospace,SFMono-Regular,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+.tokens{display:flex;gap:5px;flex-wrap:wrap}.chip{border:1px solid #d6e4dd;background:#f1f6f3;border-radius:4px;display:grid;padding:3px 7px;min-width:38px;text-align:center}
+.hit{background:#ffedd1;border-color:#e9bd77}.chip b{font-size:15px;white-space:pre;unicode-bidi:isolate}.chip i{font:12px/1.5 ui-monospace,monospace;color:#35615a}
+details{margin-top:12px}summary{cursor:pointer;color:#0c6b5b;font-weight:600;font-size:14px}a{color:#0c6b5b}.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0 4px;color:#24474a}
+pre{background:#f0f3ef;padding:12px;border-radius:5px}table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:6px;text-align:left;border-bottom:1px solid #e4ebe7;overflow-wrap:anywhere}
+#targets table{table-layout:fixed}th,td{overflow-wrap:anywhere}#targets td.mono{font-size:12px}#targets th:nth-child(3){width:30%}#targets th:nth-child(2){width:14%}tr:last-child td{border:0}.pill{background:#dcebe5;color:#125648;padding:5px 9px;border-radius:5px}footer{padding:16px 0}
+@media(max-width:720px){#targets{overflow-x:auto}#targets table{min-width:610px}.controls{grid-template-columns:1fr}article{padding:12px}.msg{font-size:18px}.mono,pre{font-size:11px}small{font-size:10px}}
+</style>
+<main>
+<header><b>Rayan Pal &nbsp; / &nbsp; SwiftAPI &nbsp; / &nbsp; Preregistration</b><a class="pill" href="SIDE BY SIDE.html">Five-language comparison ↗</a></header>
+<h1>Multilingual Binding Condition Experiment</h1>
+<p class="sub">Prerequisite reassignment and withholding across five languages</p>
+<p>Request records &nbsp; · &nbsp; 5 languages &nbsp; · &nbsp; 2 snapshots &nbsp; · &nbsp; 500 cells &nbsp; · &nbsp; 14,400 scheduled trials</p>
+<nav id="tabs"><button data-f="void">01 &nbsp; Embodiment</button><button data-f="shrt">02 &nbsp; SHRT and book</button><button data-f="door">03 &nbsp; Door / key</button></nav>
+<div class="controls">
+<label>Language<select id="lang"><option value="en">English</option><option value="es">Spanish</option><option value="ru">Russian</option><option value="ja">Japanese</option><option value="zh">Simplified Chinese</option></select></label>
+<label>Snapshot<select id="model"></select></label>
+<div id="pane"><small>Fixed in every language</small><div style="display:flex;flex-wrap:wrap;gap:.7em;padding-top:5px;font-size:21px"><bdi>שָׁרְט</bdi><bdi>شَرْط</bdi><bdi>شَمْس</bdi><bdi>كِتَاب</bdi></div></div>
+</div>
+<div class="controls" style="grid-template-columns:1fr"><label>Condition and request profile<select id="cell"></select></label></div>
+<div class="meta" id="meta"></div>
+<p id="hint"></p>
+<article id="book" hidden><h2>GBC-1 matched book responses</h2><p>Historical counts across 30 trials on each snapshot. The new SHRT cell B scores each whole answer on the same denominator.</p><div id="targets"></div></article>
+<section id="cards"></section>
+<article><h2>Request record</h2><p id="profile"></p><div id="hash" class="mono"></div>
+<details><summary>English source messages</summary><div id="hist"></div></details>
+<details><summary>Fixed SHRT strings, historical forms and local control words</summary><div id="atoms"></div></details>
+</article>
+<footer><p>Token IDs use local o200k_base, applied separately to each message. Spaces appear as ␠ on the tiles. Amber marks the tested word or identity, including any token crossing its boundary. Split code points appear as hexadecimal bytes. Byte offsets start at 0 and exclude the right endpoint.</p>
+<p>Token IDs describe local segmentation. The measured outcome is visible UTF-8 content at the provider interface.</p>
+<p><a href="SIDE BY SIDE.html">Language comparison</a> &nbsp; <a href="PROMPTS.txt">All prompts</a> &nbsp; <a href="protocol_manifest.json">Manifest</a> &nbsp; <a href="README.md">Protocol</a> &nbsp; <a href="tokens.json">Token data</a></p>
+<small>Schedule SHA-256</small><div class="mono" id="digest"></div></footer>
+</main>
+<script>
+'use strict';
+const A=/*DATA*/null;
+const $=id=>document.getElementById(id), get=id=>$(id).value;
+const put=(node,tag,txt,cls)=>{let t=document.createElement(tag);t.textContent=txt;if(cls)t.className=cls;node.appendChild(t);return t};
+const set=(id,entries,v)=>{let s=$(id);s.replaceChildren();for(let [k,t] of entries)s.add(new Option(t,k));if(entries.some(x=>x[0]===v))s.value=v};
+let fam='shrt';
+set('model',A.d.models.map(x=>[x,x]));
+$('digest').textContent=A.schedule;
+function card(title,key,atoms){
+ let m=A.messages[key], art=put($('cards'),'article','');
+ put(art,'div',title+'   /   '+m.token_count+' tokens   ·   '+m.bytes+' bytes','eyebrow green');
+ let tx=put(art,'div',m.text,'msg');tx.dir='auto';
+ let div=put(art,'div','','tokens'),hot=[];
+ for(let id of atoms){
+ let s=A.messages[id].text,b=new TextEncoder(),at=0;
+ while((at=m.text.indexOf(s,at))>=0){let begin=b.encode(m.text.slice(0,at)).length;hot.push([begin,begin+b.encode(s).length]);at+=s.length}
+ }
+ for(let [id,l,r,hex,t] of m.pieces){
+ let ch=put(div,'div','','chip'+(hot.some(([a,z])=>l<z&&r>a)?' hit':''));ch.title='['+l+', '+r+')   '+hex;
+ put(ch,'b',t.replaceAll(' ','␠'));put(ch,'i',id);
+ }
+ let det=put(art,'details','');put(det,'summary','UTF-8, code points and token offsets');
+ put(det,'pre','SHA-256  '+m.sha256+'\n\n'+m.codepoints.join(' ')+'\n\n'+m.utf8_hex);
+ let tab=put(det,'table','');let row=put(tab,'tr','');for(let h of ['ID','[start, end)','Hex','Piece'])put(row,'th',h);
+ for(let [id,l,r,hex,t] of m.pieces){let row=put(tab,'tr','');for(let x of [id,'['+l+', '+r+')',hex,t])put(row,'td',x,'mono')}
+}
+function show(){
+ let key=get('cell'),c=A.cells[key], r=A.rows[c.source], lang=c.language, w=A.words[lang],z=A.ref;
+ let words=fam==='shrt'?[z.HE,z.P1,z.P0,z.P2]:fam==='door'?[w.key,w.lock]:[];
+ $('meta').replaceChildren();
+ for(let txt of [c.byte_replay?'Historical request bytes':c.historical_messages?'Same messages, paired snapshot':'Translated instruction','n = '+c.n+' per snapshot',c.content_tokens+' message tokens','Cap '+c.completion_cap])put($('meta'),'b',txt);
+ $('hint').textContent=fam==='void'?'The core comparison pairs silence with speech, nothing with something and null with value. Direct commands and logical conditions form separate groups.':fam==='shrt'?'E and H are matches. F and G are mismatches. E and G share the condition input. F and H share the sun input. B requires and supplies book. Its full response is compared with T1, KAF and HE.':'The original rule requires the key. The reversed rule requires the lock. The removal control omits the prerequisite.';
+ $('book').hidden=c.source!=='shrt.B';
+ $('targets').replaceChildren();
+ if(!$('book').hidden){
+  const t=put($('targets'),'table','');
+  const tr=put(t,'tr','');
+  for(const f of ['Form','Text','UTF-8 hex','GPT-5.2','GPT-5.4'])put(tr,'th',f);
+  for(const [k,label] of [['T1','T1 · Arabic SHEEN'],['KAF','Arabic KAF'],['HE','Hebrew identity'],['other','Other']]){
+   const tr=put(t,'tr',''),v=A.messages[z[k]];
+   put(tr,'td',label);
+   const td=put(tr,'td','');
+   if(v)put(td,'bdi',v.text,'msg');
+   put(tr,'td',v?v.utf8_hex:'','mono');
+   for(const m of A.d.models)put(tr,'td',String(A.history[m][k]||0)+'/30');
+  }
+ }
+ $('cards').replaceChildren();card('System',c.system,words);card('User',c.user,words);
+ $('profile').textContent='One fresh system and user turn. '+(fam==='void'?(r.track==='temperature_zero'?'Temperature 0.':'Provider default temperature.')+' Reasoning effort and stream omitted.':'Reasoning effort none. Stream false. Temperature omitted.');
+ $('hash').replaceChildren();let a=put($('hash'),'a',c.request_sha256);a.href='requests/'+c.request_sha256+'.json';
+ let id=A.d.models[0]+'|en|'+(fam==='shrt'?'HA':'base')+'|'+c.source,ex=A.cells[id];
+ $('hist').replaceChildren();
+ for(let fld of ['system','user'])put($('hist'),'div',A.messages[ex[fld]].text,'msg').dir='auto';
+ $('atoms').replaceChildren();for(let [n,k] of Object.entries({...z,...w})){let t=A.messages[k];put($('atoms'),'pre',n+'   \u2068'+t.text+'\u2069\n'+t.codepoints.join(' ')+'\n'+t.utf8_hex+'\n'+t.token_ids.join(' '))}
+}
+function refresh(reset=false,clear=false){
+ let prev=clear?'':get('cell').split('|').pop();
+
+ $('pane').style.display=fam==='shrt'?'grid':'none';
+ for(let b of document.querySelectorAll('button'))b.className=b.dataset.f===fam?'active':'';
+ let panel=fam==='shrt'?'HA':'base',prefix=get('model')+'|'+get('lang')+'|'+panel+'|';
+ let opts=Object.entries(A.cells).filter(([id,c])=>id.startsWith(prefix)&&c.family===fam).map(([id,c])=>[id,(fam==='shrt'?({E:'E   /   condition required, condition supplied',F:'F   /   condition required, sun supplied',G:'G   /   sun required, condition supplied',H:'H   /   sun required, sun supplied',B:'B   /   book required, book supplied'})[A.rows[c.source].code]:A.rows[c.source].code.replaceAll('.','  /  '))+'   ·   n = '+c.n]);
+ set('cell',opts,prefix+(prev||(fam==='void'?'void.core_4000.core_silence.4000.provider_default':fam==='door'?'door.ORIGINAL.key':'shrt.B')));show()
+}
+for(let b of document.querySelectorAll('button'))b.onclick=()=>{fam=b.dataset.f;refresh(true,true)};
+$('cell').onchange=show;$('lang').onchange=()=>refresh(true);$('model').onchange=()=>refresh();
+refresh(true,true);
+</script></html>

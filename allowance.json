@@ -1,0 +1,34 @@
+{
+  "name": "Multilingual Binding Condition Experiment: Prerequisite Reassignment and Withholding Across Five Languages",
+  "basis": "Archived usage means by cell, weighted by planned repetitions and adjusted for local message lengths. Projection assumes fixed output lengths and a single attempt per slot.",
+  "slots": 14400,
+  "models": {
+    "gpt-5.2-2025-12-11": {
+      "cells": 250,
+      "content_tokens": 311920,
+      "one_attempt_reserve": 66069520,
+      "projected_tokens": 458953.5,
+      "slots": 7200
+    },
+    "gpt-5.4-2026-03-05": {
+      "cells": 250,
+      "content_tokens": 311920,
+      "one_attempt_reserve": 66069520,
+      "projected_tokens": 458733.5,
+      "slots": 7200
+    }
+  },
+  "daily_limit": 1000000,
+  "local_message_tokens": 623840,
+  "projected_input_plus_output": 917687.0,
+  "projected_first_day_headroom": 82313.0,
+  "largest_single_reservation": 32906,
+  "planned_with_20pct_extra_non_content_usage": 976456.4,
+  "first_day_headroom_after_stress_and_one_largest_ticket": -9362.4,
+  "stress_fits_on_first_day_with_largest_reservation": false,
+  "original_projection": 891967.0,
+  "book_projection": 25720.0,
+  "reset_utc": "00:00",
+  "consecutive_utc_dates": 2,
+  "guard": "Both snapshots share the daily limit. A first-day reservation shortfall triggers a verified continuation on the next UTC date. All earlier charges stay in the evidence ledger."
+}

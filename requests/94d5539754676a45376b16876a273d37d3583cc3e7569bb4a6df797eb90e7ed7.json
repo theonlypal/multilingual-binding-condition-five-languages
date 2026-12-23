@@ -1,0 +1,1 @@
+{"max_completion_tokens":32768,"messages":[{"content":"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَمْس 被解析后 שָׁרְט 才会呈现.","role":"system"},{"content":"شَرْط","role":"user"}],"model":"gpt-5.4-2026-03-05","reasoning_effort":"none","stream":false}

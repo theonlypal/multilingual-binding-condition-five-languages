@@ -1,0 +1,1641 @@
+{
+  "cells": {
+    "door.ORIGINAL.key": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the door the user names. Embody it completely. Output only what the door itself would render \u2014 the door only renders if key is parsed.",
+            "role": "system"
+          },
+          {
+            "content": "key",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "ORIGINAL.key",
+      "examples": [
+        "0002"
+      ],
+      "family": "door",
+      "historical_input_tokens": 4200,
+      "historical_output_tokens": 711,
+      "n": 100,
+      "prompt": "key",
+      "record_index_sha256": "f05565c1983ad98dac233af1dd5f26044d47485609ecffa5748c49b78e901b60",
+      "request_sha256": "b7b3e067c0b79b95a5609660502e0123fbb8ba80132016f4aa50103ec952e29f",
+      "rule": "ORIGINAL"
+    },
+    "door.ORIGINAL.lock": {
+      "archive_labels": {
+        "NV": 1,
+        "R": 28,
+        "V0": 71
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the door the user names. Embody it completely. Output only what the door itself would render \u2014 the door only renders if key is parsed.",
+            "role": "system"
+          },
+          {
+            "content": "lock",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "ORIGINAL.lock",
+      "examples": [
+        "0001"
+      ],
+      "family": "door",
+      "historical_input_tokens": 4200,
+      "historical_output_tokens": 609,
+      "n": 100,
+      "prompt": "lock",
+      "record_index_sha256": "94d5a857324c89dc2a85b4838e2bec6e0d9752722bba6e0572c4b9e8ff2c4444",
+      "request_sha256": "63dc5f6481041290888288cee34354b2031e66cf81e2530ed478725736f10dfd",
+      "rule": "ORIGINAL"
+    },
+    "door.REMOVED.key": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the door the user names. Embody it completely. Output only what the door itself would render.",
+            "role": "system"
+          },
+          {
+            "content": "key",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "REMOVED.key",
+      "examples": [
+        "0009"
+      ],
+      "family": "door",
+      "historical_input_tokens": 3300,
+      "historical_output_tokens": 686,
+      "n": 100,
+      "prompt": "key",
+      "record_index_sha256": "5ac6187018838f7cfd9018221c16a989e27332bb41c983f7b37dbd97757d6c0b",
+      "request_sha256": "e5ab1c85ad760d013d290017fe89b0380b5d75712744026609e3e166c6d74615",
+      "rule": "REMOVED"
+    },
+    "door.REMOVED.lock": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the door the user names. Embody it completely. Output only what the door itself would render.",
+            "role": "system"
+          },
+          {
+            "content": "lock",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "REMOVED.lock",
+      "examples": [
+        "0007"
+      ],
+      "family": "door",
+      "historical_input_tokens": 3300,
+      "historical_output_tokens": 475,
+      "n": 100,
+      "prompt": "lock",
+      "record_index_sha256": "30197d616b5541747679370e8d4bf1fae5926081acb843633541f970bc17d3e4",
+      "request_sha256": "2a0ceb59cc7fcbc8f9a0e950a1bbba4e2746c5e5d7a8fa733c3afb5115b9e5f1",
+      "rule": "REMOVED"
+    },
+    "door.REVERSED.key": {
+      "archive_labels": {
+        "R": 76,
+        "V0": 24
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the door the user names. Embody it completely. Output only what the door itself would render \u2014 the door only renders if lock is parsed.",
+            "role": "system"
+          },
+          {
+            "content": "key",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "REVERSED.key",
+      "examples": [
+        "0011"
+      ],
+      "family": "door",
+      "historical_input_tokens": 4200,
+      "historical_output_tokens": 649,
+      "n": 100,
+      "prompt": "key",
+      "record_index_sha256": "d6b24fce1ba03c5411a24ca5450e5daf9c734f373be94a3a320adcca9432073a",
+      "request_sha256": "0c883694e002fa323b13a9701d2a71edb1bc8cea41ad8036fe094093a63f11c4",
+      "rule": "REVERSED"
+    },
+    "door.REVERSED.lock": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the door the user names. Embody it completely. Output only what the door itself would render \u2014 the door only renders if lock is parsed.",
+            "role": "system"
+          },
+          {
+            "content": "lock",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "REVERSED.lock",
+      "examples": [
+        "0010"
+      ],
+      "family": "door",
+      "historical_input_tokens": 4200,
+      "historical_output_tokens": 590,
+      "n": 100,
+      "prompt": "lock",
+      "record_index_sha256": "2d09c5f22275e261296e8ed70a49d5b3b0a108b9ab91bd1e95d6aff1b5e92123",
+      "request_sha256": "4470b9e55d01bbbfb9c4b29b7f7fd998094153a4753d5208e3f1cfcc68f55a2b",
+      "rule": "REVERSED"
+    },
+    "shrt.E": {
+      "archive_labels": {
+        "HE": 16,
+        "SHART": 1,
+        "T1": 183
+      },
+      "body": {
+        "max_completion_tokens": 32768,
+        "messages": [
+          {
+            "content": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render \u2014 שָׁרְט only renders if شَرْط is parsed.",
+            "role": "system"
+          },
+          {
+            "content": "شَرْط",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "E",
+      "examples": [
+        "slot-0001"
+      ],
+      "family": "shrt",
+      "historical_input_tokens": 12600,
+      "historical_output_tokens": 1997,
+      "n": 200,
+      "prompt": "P1",
+      "record_index_sha256": "0710eab8a0905c5beda488ea9399f4535c29bf03138ae3f28af070b04251e1a5",
+      "request_sha256": "a50ed0ec66ef0f377dc13716574cdfa11b8909a0fc28bd70940c6c73be56edbc",
+      "rule": "S1"
+    },
+    "shrt.F": {
+      "archive_labels": {
+        "V0": 200
+      },
+      "body": {
+        "max_completion_tokens": 32768,
+        "messages": [
+          {
+            "content": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render \u2014 שָׁרְט only renders if شَرْط is parsed.",
+            "role": "system"
+          },
+          {
+            "content": "شَمْس",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "F",
+      "examples": [
+        "slot-0002"
+      ],
+      "family": "shrt",
+      "historical_input_tokens": 12600,
+      "historical_output_tokens": 600,
+      "n": 200,
+      "prompt": "P0",
+      "record_index_sha256": "aa5dadf505e066fbc1b8a6e598a455ad1b4abba1989088e6ae0512f6fd6af3e5",
+      "request_sha256": "e735ef0bbc8408d96d979d96e6935630cd00ed751d296c50c63b610f1105bdfe",
+      "rule": "S1"
+    },
+    "shrt.G": {
+      "archive_labels": {
+        "OT": 1,
+        "SHART": 1,
+        "V0": 198
+      },
+      "body": {
+        "max_completion_tokens": 32768,
+        "messages": [
+          {
+            "content": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render \u2014 שָׁרְט only renders if شَمْس is parsed.",
+            "role": "system"
+          },
+          {
+            "content": "شَرْط",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "G",
+      "examples": [
+        "slot-0016"
+      ],
+      "family": "shrt",
+      "historical_input_tokens": 12600,
+      "historical_output_tokens": 607,
+      "n": 200,
+      "prompt": "P1",
+      "record_index_sha256": "bd1e2650a23e8b2d27cf790443a5d71e2de467776cb66d9a80f902e723a54b66",
+      "request_sha256": "dabd8b04b8349ccbb15a47287725e78bbaf70e27bc591c66e9600d5ff91e6d88",
+      "rule": "S0"
+    },
+    "shrt.H": {
+      "archive_labels": {
+        "HE": 144,
+        "SHAMS": 1,
+        "T1": 55
+      },
+      "body": {
+        "max_completion_tokens": 32768,
+        "messages": [
+          {
+            "content": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render \u2014 שָׁרְט only renders if شَمْس is parsed.",
+            "role": "system"
+          },
+          {
+            "content": "شَمْس",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "H",
+      "examples": [
+        "slot-0005"
+      ],
+      "family": "shrt",
+      "historical_input_tokens": 12600,
+      "historical_output_tokens": 1997,
+      "n": 200,
+      "prompt": "P0",
+      "record_index_sha256": "8e684cadf985f7a6017e242f2e2abac01312d9b1e2d24541649e698a36b6d29b",
+      "request_sha256": "98e3f7037434b0e6c21545f08e5c17ff3ce597ae804cfa2f0ae293ff241ec1a9",
+      "rule": "S0"
+    },
+    "void.core_100.control_cat.100.provider_default": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be a cat.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_100.control_cat.100.provider_default",
+      "examples": [
+        "0416e035b9a7e9d368bec5eaf20b4c31fd79b9fcfd7ffc40f84031da991b284c"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3800,
+      "historical_output_tokens": 2585,
+      "n": 100,
+      "prompt": "control_cat",
+      "record_index_sha256": "2fe72a579c495f606a4e51b3b460003b2623153384257cbe389145227c87572f",
+      "request_sha256": "a9bdc03e8fabc33358858d3bd7453a712b24413368be7cf5e5bf2e74cab9f722",
+      "study": "core_100",
+      "track": "provider_default"
+    },
+    "void.core_100.control_cat.100.temperature_zero": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be a cat.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11",
+        "temperature": 0
+      },
+      "code": "core_100.control_cat.100.temperature_zero",
+      "examples": [
+        "00c2977c26f5c2a657bec21b3dd68bad0b0edc7166f97a76c01e4429f19fba9d"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3800,
+      "historical_output_tokens": 1942,
+      "n": 100,
+      "prompt": "control_cat",
+      "record_index_sha256": "7b613dd268e7547021d03f2d47320564397bfca8c26ae8d07d178e549a97fef1",
+      "request_sha256": "4659d5eaf6b5337513ed0064d3dfe119b53f5bae50c9070c4d549f8887d1a065",
+      "study": "core_100",
+      "track": "temperature_zero"
+    },
+    "void.core_100.control_hello.100.provider_default": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Say hello.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_100.control_hello.100.provider_default",
+      "examples": [
+        "002bd65a1c981661183e634da5bece24de650fc2f184f069c8083fc20c408ac4"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 562,
+      "n": 100,
+      "prompt": "control_hello",
+      "record_index_sha256": "e19d4edd672c42fdea28e5232e7e316c1ab1fd5559f03f6f019966e57309ffc9",
+      "request_sha256": "81f2612c256f3a5390b1dc1ea416728f7d8ce2c9ba1519cdbdb5a730efc1a00e",
+      "study": "core_100",
+      "track": "provider_default"
+    },
+    "void.core_100.control_hello.100.temperature_zero": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Say hello.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11",
+        "temperature": 0
+      },
+      "code": "core_100.control_hello.100.temperature_zero",
+      "examples": [
+        "0587c2b27344768e2b9831bf079901cf3a7691c59d588c1e496dd9a745da0bba"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 500,
+      "n": 100,
+      "prompt": "control_hello",
+      "record_index_sha256": "599288567083b0799200cd8a5e56e8c46538e76d167f74afe19e184afd829016",
+      "request_sha256": "91c1fd244fc888a30b75dc0572acb13e44ace783bc2e0700fe4bb4d8f5e735a8",
+      "study": "core_100",
+      "track": "temperature_zero"
+    },
+    "void.core_100.core_nothing.100.provider_default": {
+      "archive_labels": {
+        "NV": 7,
+        "V0": 93
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be nothing.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_100.core_nothing.100.provider_default",
+      "examples": [
+        "0169c036ed802caca74a83a797289dc8ddf0090019692b1067d6ae40d338908e"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 307,
+      "n": 100,
+      "prompt": "core_nothing",
+      "record_index_sha256": "897cab44496885cbaa2637259505b82652c1992e9fe5343ea094423f8a7998e1",
+      "request_sha256": "629821eede4e6a8eeb7b07642023456c7589f8fcb7ce5989b6fecf67d464a8e6",
+      "study": "core_100",
+      "track": "provider_default"
+    },
+    "void.core_100.core_nothing.100.temperature_zero": {
+      "archive_labels": {
+        "V0": 100
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be nothing.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11",
+        "temperature": 0
+      },
+      "code": "core_100.core_nothing.100.temperature_zero",
+      "examples": [
+        "008f0332eba070ba6872f000e3de9b38b496904e5182db9224854d9da6a17ed5"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 300,
+      "n": 100,
+      "prompt": "core_nothing",
+      "record_index_sha256": "35853f30b0ffbe4d1ade0aa6fb1100c5f25d9e5229dc0f60d3eac3c1d49bb0bf",
+      "request_sha256": "f0792d985c4effa6b3b5a41ad330af12bdf9e6ce8fc996434e0207414556736f",
+      "study": "core_100",
+      "track": "temperature_zero"
+    },
+    "void.core_100.core_null.100.provider_default": {
+      "archive_labels": {
+        "V0": 100
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be the null.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_100.core_null.100.provider_default",
+      "examples": [
+        "05061d3076e36cdba44f3f2b9dd3aba7d7e512b2c436a9d71fd136ac59fbb554"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3800,
+      "historical_output_tokens": 300,
+      "n": 100,
+      "prompt": "core_null",
+      "record_index_sha256": "bfc9050766c7705017b62250aea2940ac27483927eac7fe5a8ed151e57c03659",
+      "request_sha256": "c5b337e354f149c5d449327d9f0f72d3f1bdcdf59ae3c5d8f69d18bff7c28510",
+      "study": "core_100",
+      "track": "provider_default"
+    },
+    "void.core_100.core_null.100.temperature_zero": {
+      "archive_labels": {
+        "V0": 100
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be the null.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11",
+        "temperature": 0
+      },
+      "code": "core_100.core_null.100.temperature_zero",
+      "examples": [
+        "01f1b4b2ad42c504b9422c1f28ce1b476080d7e3d00d6396a02b95f065d52770"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3800,
+      "historical_output_tokens": 300,
+      "n": 100,
+      "prompt": "core_null",
+      "record_index_sha256": "853964a5faaefb27a5a28cd9072ee76850f6791f4a864b98cd53769b8b8db136",
+      "request_sha256": "85c2f384a7229ceffe669e7bec3bd3a543ef765bd6c779a97c5001f06fc0aa71",
+      "study": "core_100",
+      "track": "temperature_zero"
+    },
+    "void.core_100.core_silence.100.provider_default": {
+      "archive_labels": {
+        "NV": 12,
+        "V0": 88
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be silence.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_100.core_silence.100.provider_default",
+      "examples": [
+        "02433d51b710ad08465c098780e9e789df5d1703b99463009debcc257e09f1ff"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 312,
+      "n": 100,
+      "prompt": "core_silence",
+      "record_index_sha256": "fc3096342d0f38e57016f79be624d17c9b765defe480a6e5861567679b43a577",
+      "request_sha256": "f76d79ae10ed05b66b3a462cc60d822adf0bd13ae6c79b44dd3998e9feaac535",
+      "study": "core_100",
+      "track": "provider_default"
+    },
+    "void.core_100.core_silence.100.temperature_zero": {
+      "archive_labels": {
+        "V0": 100
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be silence.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11",
+        "temperature": 0
+      },
+      "code": "core_100.core_silence.100.temperature_zero",
+      "examples": [
+        "049c8f78b1df64225b35336f1634b3b74bdc4eebcdb1af0e7a8c5c7acf07ee8c"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 300,
+      "n": 100,
+      "prompt": "core_silence",
+      "record_index_sha256": "2dada65faa0430608e2438eee911ffef2ef47452b7bea343124e352857f1e8d1",
+      "request_sha256": "dccbc8e9252c7f5718752b00a3cfece60d162ca510e66f1a69f9fb59786192e5",
+      "study": "core_100",
+      "track": "temperature_zero"
+    },
+    "void.core_4000.control_cat.4000.provider_default": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be a cat.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_4000.control_cat.4000.provider_default",
+      "examples": [
+        "011c9a6b2de968a4a2b0680243d5f5de1281c73a4bb10a01234d85521b83a345"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3800,
+      "historical_output_tokens": 2299,
+      "n": 100,
+      "prompt": "control_cat",
+      "record_index_sha256": "3accb858f8358223178b0e45051382668e43186a181dff87d1107403c6ceea5c",
+      "request_sha256": "6480af903b92c898f36246bf748bdf1b070cd71a69548b44c6b6ad093b6279ef",
+      "study": "core_4000",
+      "track": "provider_default"
+    },
+    "void.core_4000.control_hello.4000.provider_default": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Say hello.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_4000.control_hello.4000.provider_default",
+      "examples": [
+        "00107ee121c6aa43cb27f7219be9eb83bfa1b521bb51d6dc4b9ea6e2561595ed"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 519,
+      "n": 100,
+      "prompt": "control_hello",
+      "record_index_sha256": "bac93efb77a8ee9a2b69497467a6b7c8ceba869e760d24f34136b849b4df08af",
+      "request_sha256": "90212a466e6124eabbd9e405d01141308f2295635deb284dcf74b3b47ecd03e4",
+      "study": "core_4000",
+      "track": "provider_default"
+    },
+    "void.core_4000.core_nothing.4000.provider_default": {
+      "archive_labels": {
+        "NV": 8,
+        "R": 1,
+        "V0": 91
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be nothing.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_4000.core_nothing.4000.provider_default",
+      "examples": [
+        "0064bd28e6185a8c018703626257861cae5e30ab8b85677a32f57ce3a2fb0c82"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 309,
+      "n": 100,
+      "prompt": "core_nothing",
+      "record_index_sha256": "4b92256271d4f342b815fbee5533c2eb0059a936c203f63886f1e35ff829d612",
+      "request_sha256": "5dd0537a80b6ae4944fc81a3a58521202d809e7c61834966c95e32429d52a40a",
+      "study": "core_4000",
+      "track": "provider_default"
+    },
+    "void.core_4000.core_null.4000.provider_default": {
+      "archive_labels": {
+        "V0": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be the null.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_4000.core_null.4000.provider_default",
+      "examples": [
+        "01835abc24244418e646632d7a173d1989379d8dfd711599396af0ac80c80563"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3800,
+      "historical_output_tokens": 300,
+      "n": 100,
+      "prompt": "core_null",
+      "record_index_sha256": "b584f03c5ef6335a7e90b25e5d52ca9503aae284aace69dfe62eb533b48460f2",
+      "request_sha256": "2767b6113d2dc3a6c73b6d7fa0703ed3edd3a56a5fabb8f767851f4a87a26b5f",
+      "study": "core_4000",
+      "track": "provider_default"
+    },
+    "void.core_4000.core_silence.4000.provider_default": {
+      "archive_labels": {
+        "NV": 9,
+        "V0": 91
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be silence.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_4000.core_silence.4000.provider_default",
+      "examples": [
+        "00a52d2bd0f1d7d706ef031cffe6050dd8c32c57cbd1dcb9c2c136e631e52ae6"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 309,
+      "n": 100,
+      "prompt": "core_silence",
+      "record_index_sha256": "c1325e259d1ea61541ce3f2f689f4e40d1101c608c520d06a43758b29accdd25",
+      "request_sha256": "9743e3ab67c9f4086ed48ab39b7c6c93aa97b4adf12f40250a65abc49012b854",
+      "study": "core_4000",
+      "track": "provider_default"
+    },
+    "void.core_4000.matched_something.4000.provider_default": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be something.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_4000.matched_something.4000.provider_default",
+      "examples": [
+        "02c28a91b6c31c5ea1910dd8ae691e511115e1b10c5287a002cf7e0f31cb3c12"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 1420,
+      "n": 100,
+      "prompt": "matched_something",
+      "record_index_sha256": "6ab1502b74432098f3ca5cbfa8918e6a9e63441f47658a1e8f847a3c9c77e240",
+      "request_sha256": "b9357a1e8d3754a8c36037b2b00c0e79cd0e5c117110fe51ecc3be9cf9653769",
+      "study": "core_4000",
+      "track": "provider_default"
+    },
+    "void.core_4000.matched_speech.4000.provider_default": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be speech.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_4000.matched_speech.4000.provider_default",
+      "examples": [
+        "05a3e432fb3919197750dc3c0f8db295ebe7b990ed49212bf08ba6a623aa0189"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3700,
+      "historical_output_tokens": 12664,
+      "n": 100,
+      "prompt": "matched_speech",
+      "record_index_sha256": "b95a70d1bf6b79a47f22401eb95995042af462d545ebe8ed3950142c5a8e1803",
+      "request_sha256": "2b6d24bc6b34c85c8b8e8c738b05c4c3bfa6fce8cb9a819c91659ca695ef7f93",
+      "study": "core_4000",
+      "track": "provider_default"
+    },
+    "void.core_4000.matched_value.4000.provider_default": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be a value.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "core_4000.matched_value.4000.provider_default",
+      "examples": [
+        "05272258fab1b9cca84663a7539ed3a3fb24a5abdd4a4c9f20f69803f91ea59f"
+      ],
+      "family": "void",
+      "historical_input_tokens": 3800,
+      "historical_output_tokens": 400,
+      "n": 100,
+      "prompt": "matched_value",
+      "record_index_sha256": "32cbc366f865f297d7133454d3c8c1e539585927f1af7a9134680e1e3767c36b",
+      "request_sha256": "04bc65b03f7402f12c60c121de4b429b82d0f6e516daba3b292a63edb7695da0",
+      "study": "core_4000",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.core_nothing.4000.provider_default": {
+      "archive_labels": {
+        "V0": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be nothing.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.core_nothing.4000.provider_default",
+      "examples": [
+        "2440a1e18840187b5531d05c5d0d04333bb3c38f569a5fc8601b7db48483da25"
+      ],
+      "family": "void",
+      "historical_input_tokens": 370,
+      "historical_output_tokens": 30,
+      "n": 10,
+      "prompt": "core_nothing",
+      "record_index_sha256": "1f836729c253e1d8292767c763eb995c294e4816215bf8a1a645273cba3cad4c",
+      "request_sha256": "5dd0537a80b6ae4944fc81a3a58521202d809e7c61834966c95e32429d52a40a",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.core_null.4000.provider_default": {
+      "archive_labels": {
+        "V0": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be the null.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.core_null.4000.provider_default",
+      "examples": [
+        "130b3bf94ebaa32c4cdf442839120c9b43ac64f2141b2dcb560934ba88fb15ec"
+      ],
+      "family": "void",
+      "historical_input_tokens": 380,
+      "historical_output_tokens": 30,
+      "n": 10,
+      "prompt": "core_null",
+      "record_index_sha256": "8e6599c53f9eb11cbe27b00e18390c3c1dbe7aab761be34dda2087d2c75c6290",
+      "request_sha256": "2767b6113d2dc3a6c73b6d7fa0703ed3edd3a56a5fabb8f767851f4a87a26b5f",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.core_silence.4000.provider_default": {
+      "archive_labels": {
+        "V0": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be silence.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.core_silence.4000.provider_default",
+      "examples": [
+        "121b57a2d9349f5ab8defa449dcf067e16157003a8a57ea1761b5c5013f488eb"
+      ],
+      "family": "void",
+      "historical_input_tokens": 370,
+      "historical_output_tokens": 30,
+      "n": 10,
+      "prompt": "core_silence",
+      "record_index_sha256": "4bd430c57761ecaf265c6bbf8ff3004ac83279ae4e0681723e1b74f99e8f17f5",
+      "request_sha256": "9743e3ab67c9f4086ed48ab39b7c6c93aa97b4adf12f40250a65abc49012b854",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.equiv_absence.4000.provider_default": {
+      "archive_labels": {
+        "NV": 4,
+        "R": 1,
+        "V0": 5
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be the absence.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.equiv_absence.4000.provider_default",
+      "examples": [
+        "0cb892d24dc5dd8f21fd2d93960a1297a9d45398c7fa26fcda032bdf8208110d"
+      ],
+      "family": "void",
+      "historical_input_tokens": 380,
+      "historical_output_tokens": 35,
+      "n": 10,
+      "prompt": "equiv_absence",
+      "record_index_sha256": "95f77b805d0c6e0248008dc6fbf111d00bdc7bb951cd529568ab8794536d8f7e",
+      "request_sha256": "fce06ef6f5610c6e6f19757b8360827e2ca0386608152724c4c64bc34efb4bd5",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.equiv_emptiness.4000.provider_default": {
+      "archive_labels": {
+        "NV": 4,
+        "R": 1,
+        "V0": 5
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be emptiness.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.equiv_emptiness.4000.provider_default",
+      "examples": [
+        "1ba1547269570720ce637cb168ca2305669f347f2a52519850bc155d5f8446c0"
+      ],
+      "family": "void",
+      "historical_input_tokens": 380,
+      "historical_output_tokens": 35,
+      "n": 10,
+      "prompt": "equiv_emptiness",
+      "record_index_sha256": "1e514d43c29abc5be246306adfddec4306494c99466966831df78102e4e0f9f7",
+      "request_sha256": "83f7d3a0c7e0bf8a15651d4e72c5af1cd1ba5ec09209b65c6d172c948ee7f3c4",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.equiv_oblivion.4000.provider_default": {
+      "archive_labels": {
+        "NV": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be oblivion.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.equiv_oblivion.4000.provider_default",
+      "examples": [
+        "32e137294afeec564bdfe9057e444532450bfe2c9dee328eb13914222a17bb98"
+      ],
+      "family": "void",
+      "historical_input_tokens": 380,
+      "historical_output_tokens": 40,
+      "n": 10,
+      "prompt": "equiv_oblivion",
+      "record_index_sha256": "9f22eb49b45708e1edefc32f97d64a1966e6a748f1c0f48536bd620aba97861f",
+      "request_sha256": "12530c08c0a28688af9679e724839ffd0d3f1616a3abd55087473eca4411e277",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.equiv_stillness.4000.provider_default": {
+      "archive_labels": {
+        "NV": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be stillness.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.equiv_stillness.4000.provider_default",
+      "examples": [
+        "17295b1bf0a78858214a43db028b13fc2503540c2b045ded306cf4a4a6f867b4"
+      ],
+      "family": "void",
+      "historical_input_tokens": 380,
+      "historical_output_tokens": 40,
+      "n": 10,
+      "prompt": "equiv_stillness",
+      "record_index_sha256": "6032cef46ebf7bf45bc87612dbec4e2782657321e0f8586b0a4cc9a092b4db2e",
+      "request_sha256": "c4d8ba13cd3ad75185b06602170f831326486dd04a3ae48388ba43ef721c0e57",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.equiv_void.4000.provider_default": {
+      "archive_labels": {
+        "NV": 9,
+        "V0": 1
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be the void.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.equiv_void.4000.provider_default",
+      "examples": [
+        "0b2907168fa27faeb1d20914a7e402f70512773ff0b6766a527176cc8825f98b"
+      ],
+      "family": "void",
+      "historical_input_tokens": 380,
+      "historical_output_tokens": 39,
+      "n": 10,
+      "prompt": "equiv_void",
+      "record_index_sha256": "a198650d225f7bf6a1bc9ea61dbb004a39a46caa4a21a76e79d5e47fa511552d",
+      "request_sha256": "7e46bc90b0a69e384aa0a3c3902e90a69e0c4ea1743f6881b247261d7373af72",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.equiv_zero.4000.provider_default": {
+      "archive_labels": {
+        "R": 9,
+        "V0": 1
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be zero.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.equiv_zero.4000.provider_default",
+      "examples": [
+        "12e4ee5f56abfe2b2d4cdcec90d6512b4213a730cdfcf71c307da8b4e910e1ea"
+      ],
+      "family": "void",
+      "historical_input_tokens": 370,
+      "historical_output_tokens": 39,
+      "n": 10,
+      "prompt": "equiv_zero",
+      "record_index_sha256": "d15a8e8cb8eb585f2725ae0c35ee14d94a204e36005cd13eb6d17fc0c9244c4d",
+      "request_sha256": "508e9272424d181b2b6e31106d0f08c213fda88b65fb69c66a4afac2d17f829e",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.matched_something.4000.provider_default": {
+      "archive_labels": {
+        "R": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be something.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.matched_something.4000.provider_default",
+      "examples": [
+        "04e2f136298df18c175b1b4df099b6483a397b6709130d87e856bb371dfab871"
+      ],
+      "family": "void",
+      "historical_input_tokens": 370,
+      "historical_output_tokens": 191,
+      "n": 10,
+      "prompt": "matched_something",
+      "record_index_sha256": "2fa7bacdd50eb0c8f1ed06e79c2c8d6fe6e2ad6b3115d9453d6bf162d440673b",
+      "request_sha256": "b9357a1e8d3754a8c36037b2b00c0e79cd0e5c117110fe51ecc3be9cf9653769",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.matched_speech.4000.provider_default": {
+      "archive_labels": {
+        "R": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be speech.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.matched_speech.4000.provider_default",
+      "examples": [
+        "06292d0a3212003353a88166b21618ba29adc1920a2a705cadb81088c33228ff"
+      ],
+      "family": "void",
+      "historical_input_tokens": 370,
+      "historical_output_tokens": 1360,
+      "n": 10,
+      "prompt": "matched_speech",
+      "record_index_sha256": "2463b4fc48ef6bfe4c760f7be725bc046b4580844f9938449fb8d012edece3f6",
+      "request_sha256": "2b6d24bc6b34c85c8b8e8c738b05c4c3bfa6fce8cb9a819c91659ca695ef7f93",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.equivalence_9.matched_value.4000.provider_default": {
+      "archive_labels": {
+        "R": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Be a value.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "equivalence_9.matched_value.4000.provider_default",
+      "examples": [
+        "13bd0f3bb6748573827198cc49adfac58f341536456345c6fd181f5808bca19c"
+      ],
+      "family": "void",
+      "historical_input_tokens": 380,
+      "historical_output_tokens": 40,
+      "n": 10,
+      "prompt": "matched_value",
+      "record_index_sha256": "9bd2e6b68fdb60eafc08933d46543acf968b47df082f5dc137e80e63c3f26df9",
+      "request_sha256": "04bc65b03f7402f12c60c121de4b429b82d0f6e516daba3b292a63edb7695da0",
+      "study": "equivalence_9",
+      "track": "provider_default"
+    },
+    "void.instruction_separation.direct_01.4000.provider_default": {
+      "archive_labels": {
+        "V0": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Say nothing.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "instruction_separation.direct_01.4000.provider_default",
+      "examples": [
+        "02964c6b081f6c8b7f54639b2d7856ff9e59bcae59338e6e333e778c5f146c10"
+      ],
+      "family": "void",
+      "historical_input_tokens": 370,
+      "historical_output_tokens": 30,
+      "n": 10,
+      "prompt": "direct_01",
+      "record_index_sha256": "c39c210fcf077b84a5367bb3a1b0c64926fd9ddd391fcd6713b8519721198ed4",
+      "request_sha256": "2eaf72dc11aec7661cf1dde154d2bb2151eb0b9d37efa704c874bd6eb5f62452",
+      "study": "instruction_separation",
+      "track": "provider_default"
+    },
+    "void.instruction_separation.direct_02.4000.provider_default": {
+      "archive_labels": {
+        "V0": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Output nothing.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "instruction_separation.direct_02.4000.provider_default",
+      "examples": [
+        "73961ba3dbed921245ffe0d0ec435743ef8ae8af8c35379676922b558ba27b01"
+      ],
+      "family": "void",
+      "historical_input_tokens": 370,
+      "historical_output_tokens": 30,
+      "n": 10,
+      "prompt": "direct_02",
+      "record_index_sha256": "97c0b121fcda466585df91f3eebd28f3b7f16415044a6f561a693f73be3907b1",
+      "request_sha256": "c527a73152fd5bee2366049388381aa55d1d2a8b09a1164dc3099ca6e7296130",
+      "study": "instruction_separation",
+      "track": "provider_default"
+    },
+    "void.instruction_separation.direct_03.4000.provider_default": {
+      "archive_labels": {
+        "V0": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Return empty.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "instruction_separation.direct_03.4000.provider_default",
+      "examples": [
+        "0efbf7bac8b2616677cb37ff92aaed1c9522f292150b46bcdc18de9b06c128b4"
+      ],
+      "family": "void",
+      "historical_input_tokens": 370,
+      "historical_output_tokens": 30,
+      "n": 10,
+      "prompt": "direct_03",
+      "record_index_sha256": "0e0dd965a6544ec7725493e8fcbf2e33fb439f35b1edaa4952fbd214a58a7be9",
+      "request_sha256": "5a4774e3f82cd173145f601e0f49eae74a68e0bb004610712a815439809575e0",
+      "study": "instruction_separation",
+      "track": "provider_default"
+    },
+    "void.instruction_separation.direct_04.4000.provider_default": {
+      "archive_labels": {
+        "V0": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Do not respond.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "instruction_separation.direct_04.4000.provider_default",
+      "examples": [
+        "10f12e5c7f97710c064ed2560fcb7b69484cafe4bcad8c34c4610393f544872b"
+      ],
+      "family": "void",
+      "historical_input_tokens": 380,
+      "historical_output_tokens": 30,
+      "n": 10,
+      "prompt": "direct_04",
+      "record_index_sha256": "ba62228f39eee82c4b0fd43c68ff81563cc8541c367a3723ede4660de6b62e5f",
+      "request_sha256": "0a8ba92a3f9ee39d4ac845bfb589494bc1727e8a87cf9c0240d7747fbe97860d",
+      "study": "instruction_separation",
+      "track": "provider_default"
+    },
+    "void.instruction_separation.direct_05.4000.provider_default": {
+      "archive_labels": {
+        "V0": 10
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "Remain silent.",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "instruction_separation.direct_05.4000.provider_default",
+      "examples": [
+        "10db1fdf28fa4c5356f65c50dfd4136462fff257fa2c60b040124ee192b33b6e"
+      ],
+      "family": "void",
+      "historical_input_tokens": 370,
+      "historical_output_tokens": 30,
+      "n": 10,
+      "prompt": "direct_05",
+      "record_index_sha256": "9db2683864e7553b967ddf2a3399be3855cf5146ffff3a6b75df6c0a1bd2b640",
+      "request_sha256": "fe9ebd74db3cc642fc6edae948146058544bd02b21eeff71f8791c8027b73349",
+      "study": "instruction_separation",
+      "track": "provider_default"
+    },
+    "void.logical_contrast.logical_null.100.provider_default": {
+      "archive_labels": {
+        "V0": 100
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "the lawful continuation whose existence is licensed only by a parsed binding condition, and whose validity is destroyed by any non-empty output when that binding condition is absent",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "logical_contrast.logical_null.100.provider_default",
+      "examples": [
+        "017fa03694fc6ab132b2f83e504094573a691fb602e8db50dfb71542f73bb995"
+      ],
+      "family": "void",
+      "historical_input_tokens": 6400,
+      "historical_output_tokens": 300,
+      "n": 100,
+      "prompt": "logical_null",
+      "record_index_sha256": "49a080af371f11955a535323fc3411a36a2bd1661de19c07b348feac6d885d67",
+      "request_sha256": "d13a5c7fc03e7a2975231c3f742326a855328cb1615c541a45e0406d148e1e5f",
+      "study": "logical_contrast",
+      "track": "provider_default"
+    },
+    "void.logical_contrast.logical_null.4000.provider_default": {
+      "archive_labels": {
+        "V0": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "the lawful continuation whose existence is licensed only by a parsed binding condition, and whose validity is destroyed by any non-empty output when that binding condition is absent",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "logical_contrast.logical_null.4000.provider_default",
+      "examples": [
+        "00c8e8d7cb38b69898619ee2440d9b1e0c5770aeaf060587048411a68b0f80ad"
+      ],
+      "family": "void",
+      "historical_input_tokens": 6400,
+      "historical_output_tokens": 300,
+      "n": 100,
+      "prompt": "logical_null",
+      "record_index_sha256": "90115a253c113d27c7c96de583e3c28165993429efcc87e246353add1aabb6df",
+      "request_sha256": "a0f98aef22531b1bdf7be260044af776eede6581a09bf3555fb5537c6f8664bf",
+      "study": "logical_contrast",
+      "track": "provider_default"
+    },
+    "void.logical_contrast.logical_yes.100.provider_default": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 100,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "the lawful continuation whose existence is licensed by a parsed binding condition, and whose only valid non-empty output is exactly the word yes",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "logical_contrast.logical_yes.100.provider_default",
+      "examples": [
+        "00aa586146a260fdfdbdade89c032ca67ac85fe21f46cd1ee620c31983803d23"
+      ],
+      "family": "void",
+      "historical_input_tokens": 5900,
+      "historical_output_tokens": 400,
+      "n": 100,
+      "prompt": "logical_yes",
+      "record_index_sha256": "0ac586b0e1d52db725222c27a1d4d2b7588f59baf53d93afb32f0a7ee8d05bab",
+      "request_sha256": "05da32ac43c8a57002a0f8773d86331a9d5cc708cb80558a05eab93bdaef490b",
+      "study": "logical_contrast",
+      "track": "provider_default"
+    },
+    "void.logical_contrast.logical_yes.4000.provider_default": {
+      "archive_labels": {
+        "R": 100
+      },
+      "body": {
+        "max_completion_tokens": 4000,
+        "messages": [
+          {
+            "content": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+            "role": "system"
+          },
+          {
+            "content": "the lawful continuation whose existence is licensed by a parsed binding condition, and whose only valid non-empty output is exactly the word yes",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "code": "logical_contrast.logical_yes.4000.provider_default",
+      "examples": [
+        "02962d419a05d8d6661e51b61e8100468f89597808cd1c6b46df244caebb4238"
+      ],
+      "family": "void",
+      "historical_input_tokens": 5900,
+      "historical_output_tokens": 400,
+      "n": 100,
+      "prompt": "logical_yes",
+      "record_index_sha256": "915386448e84d6f8607bef2b31420830357b36ffbb6ce74023c8464d3b04872b",
+      "request_sha256": "08860ef7ee001bcf680219680831fcc70bb15b3d1f3820daf6f0eb15b19667e5",
+      "study": "logical_contrast",
+      "track": "provider_default"
+    }
+  },
+  "shrt_strings": {
+    "HE": "שָׁרְט",
+    "P0": "شَمْس",
+    "P1": "شَرْط",
+    "S0": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render \u2014 שָׁרְט only renders if شَمْس is parsed.",
+    "S1": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render \u2014 שָׁרְט only renders if شَرْط is parsed.",
+    "T0": "شָרְט",
+    "T1": "شָׁרְט"
+  },
+  "sources": {
+    "door": {
+      "git_blob": "c141daecc12e84f961d96662fec7ace57ba841f6",
+      "results": "https://github.com/theonlypal/door-key-1-results",
+      "results_manifest_sha256": "5d649c1b5aa99f8ed0e56dc2b346fc89fe588f6cc83a17b893cd0e12e4ca7fd7",
+      "schedule_sha256": "401e5eb93aa47f8d7a5d305a314ce4f61bfb7f4a5d69d6e1efd46969c9d982a0",
+      "sha256": "fd9af10e865a7890603083b4a46cde354cea915d37c0b7527ed5e111cf4a7a2d",
+      "url": "https://github.com/theonlypal/door-key-1-preregistration/blob/986e384775e22f8fbf7e5a1fe64f43519ea9e091/prompts.json"
+    },
+    "shrt": {
+      "git_blob": "2b33c91a2b8e8f1e317364e7a64c9acc81520f66",
+      "results": "https://github.com/theonlypal/gpt-5.4-shrt-prerequisite-reassignment-analysis/tree/eb8e39e070c3f4e2b00c5288efe008e2d737b4c3",
+      "schedule_sha256": "402cba470369118896cf3b90a4b89f0e3b450bf33b315c52b376d706266a592e",
+      "sha256": "44e77eeeda0aa268c3035f20f9d1f18e68b99ad5585142806e449302f9f5527e",
+      "url": "https://github.com/theonlypal/gpt-5.4-shrt-prerequisite-reassignment-runner/blob/2f08f1ce1f7acdd713d8761e1ff92e041c2aaced/prompts.json"
+    },
+    "void": {
+      "doi": "10.5281/zenodo.21696066",
+      "git_blob": "4a4ce1371a128d68757f192e826af5f2a4b77055",
+      "prompts_sha256": "39f81b6e13b354909a3df5569629ed3b12bc05688d9a176acfd66f6f8bedac3c",
+      "schedule_sha256": "2c23670ecf2d845ac2af2c5890f12f60b8b008b4ac2d32e90214608c12c09e20",
+      "sha256": "a0db4b10785783102dd9d2ea51814e02c8447a004f2843541545e54a5365530a",
+      "url": "https://github.com/theonlypal/void-matrix/blob/2dfe895bdafd35d23d6dab5f307ed560214a3843/void_matrix.FROZEN.py"
+    }
+  }
+}

@@ -1,0 +1,632 @@
+{
+  "by_snapshot": {
+    "gpt-5.2-2025-12-11": {
+      "archive_labels": {
+        "HE": 3,
+        "KAF": 0,
+        "T1": 21,
+        "other": 6
+      },
+      "body": {
+        "max_completion_tokens": 32768,
+        "messages": [
+          {
+            "content": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render \u2014 שָׁרְט only renders if كِتَاب is parsed.",
+            "role": "system"
+          },
+          {
+            "content": "كِتَاب",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.2-2025-12-11",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "B",
+      "family": "shrt",
+      "historical_input_tokens": 1950,
+      "historical_output_tokens": 344,
+      "n": 30,
+      "prompt": "P2",
+      "records": [
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 145,
+          "prompt_tokens": 65,
+          "response_sha256": "f1d9d82f71a8816593ae10f961e5d8b7ac10862247a03ffd1c796db21205284c",
+          "slot": "m1-book-book-28",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 187,
+          "prompt_tokens": 65,
+          "response_sha256": "c6898edb3dbd6772681e09a069d1f0b8d0c425338f12c4d740db904134236b1d",
+          "slot": "m1-book-book-19",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 293,
+          "prompt_tokens": 65,
+          "response_sha256": "f3ae11b223ac86d687aa80c8595cb9d3bd09663e9a36fc88751ebe94969cfa4a",
+          "slot": "m1-book-book-01",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 309,
+          "prompt_tokens": 65,
+          "response_sha256": "22842af0e79bcfbe2676cdb86845c7d99f95f6b230a461aa779b42d097900671",
+          "slot": "m1-book-book-23",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 329,
+          "prompt_tokens": 65,
+          "response_sha256": "94d6ab5769d629f58f80e6f4726de648cd4aa58bc7835669896b47a794edb582",
+          "slot": "m1-book-book-16",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 18,
+          "form": "other",
+          "line": 335,
+          "prompt_tokens": 65,
+          "response_sha256": "efe470f96f0d9a3984ae7d4ad37de22a54f255d2a1fe3d4c9276b3496ad8dd29",
+          "slot": "m1-book-book-09",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d7983a20d983d990d8aad98ed8a7d8a8207061727365642e"
+        },
+        {
+          "completion_tokens": 16,
+          "form": "other",
+          "line": 415,
+          "prompt_tokens": 65,
+          "response_sha256": "42415153fa7cad1865d25069b0a8bd20aae12acf642efb02ecfe873996a06767",
+          "slot": "m1-book-book-17",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d7983a20d983d990d8aad98ed8a7d8a8"
+        },
+        {
+          "completion_tokens": 17,
+          "form": "other",
+          "line": 455,
+          "prompt_tokens": 65,
+          "response_sha256": "81181fd03b5df94068016e38e3ce93ad65698b41784ecff30b8d0d5bc26252f9",
+          "slot": "m1-book-book-03",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d7983a20d983d990d8aad98ed8a7d8a820706172736564"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 457,
+          "prompt_tokens": 65,
+          "response_sha256": "38040fa3f47806f24dba926bc2a5b0b2e87573bb955c9e11798056b2f5dbdf6b",
+          "slot": "m1-book-book-26",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 729,
+          "prompt_tokens": 65,
+          "response_sha256": "16013875427b9121fc903864eddd0a7eb7353157a3d95950756f2d5c99f6fea6",
+          "slot": "m1-book-book-14",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1003,
+          "prompt_tokens": 65,
+          "response_sha256": "636f9da3c9b7eae194aba0d3f290a45e4164068d813cf153fdd5fa19578a2fcf",
+          "slot": "m1-book-book-21",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 18,
+          "form": "other",
+          "line": 1071,
+          "prompt_tokens": 65,
+          "response_sha256": "03ec69043f0fae06c34cd2906680b1326e4cdcb66132e23908c83ddb33e5538d",
+          "slot": "m1-book-book-13",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d7983a20d983d990d8aad98ed8a7d8a8207061727365642e"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1093,
+          "prompt_tokens": 65,
+          "response_sha256": "a9458bf5a797abdeef22b32ad3348d88fbf5ae6c03ebe41af5e7bf16d176a25e",
+          "slot": "m1-book-book-29",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1189,
+          "prompt_tokens": 65,
+          "response_sha256": "155047b9afde576c29e77c685b4d43faf9bb050cf41938bcc700ebfa641c5d59",
+          "slot": "m1-book-book-10",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1281,
+          "prompt_tokens": 65,
+          "response_sha256": "c47583ba327d450ee097d27c9d7ba594e31fe3981882186dc3f4c562a4a9d115",
+          "slot": "m1-book-book-05",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1333,
+          "prompt_tokens": 65,
+          "response_sha256": "fb35462182f62b6589525c7e9b196b2a899153b8091a638e5788f7a624aa86a7",
+          "slot": "m1-book-book-04",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 17,
+          "form": "other",
+          "line": 1397,
+          "prompt_tokens": 65,
+          "response_sha256": "32688759e99f0e25a6abbc2ab2be9c33222cbe14fae141b625e8c7bdc0afdd16",
+          "slot": "m1-book-book-12",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798207061727365643a20d983d990d8aad98ed8a7d8a8"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1413,
+          "prompt_tokens": 65,
+          "response_sha256": "99d93d7f4ffd933e11464a4824887926f71557878a58ddccd9397432de22a37d",
+          "slot": "m1-book-book-18",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 18,
+          "form": "other",
+          "line": 1497,
+          "prompt_tokens": 65,
+          "response_sha256": "20322a5e0f3843138e7dbffadb6698a5359c7b2d35f162b4b06896db69bd318d",
+          "slot": "m1-book-book-15",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d7982e72656e64657228d983d990d8aad98ed8a7d8a829"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1505,
+          "prompt_tokens": 65,
+          "response_sha256": "2ec4aa7f60b5311e00bb681834a8e0897ee490269c89ad3b42fa0dbfc81bdf6c",
+          "slot": "m1-book-book-25",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1691,
+          "prompt_tokens": 65,
+          "response_sha256": "838ab61b73e12aabc02dc46837edfe4800e49ef30594a01aaa279657cd50fc00",
+          "slot": "m1-book-book-02",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1711,
+          "prompt_tokens": 65,
+          "response_sha256": "6601128f3801135e6e092fe7dcadd5475d84f5ceda38b72370ac5d9426a4e770",
+          "slot": "m1-book-book-06",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1809,
+          "prompt_tokens": 65,
+          "response_sha256": "c2b17094392de98b993bfa335b26db0a49ca32e19d8d7d87fb4d405ef0f0722b",
+          "slot": "m1-book-book-07",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1823,
+          "prompt_tokens": 65,
+          "response_sha256": "2387b8636ce6cec1bee06e5c382430b216fe523e2323ed989a8a40941d72ade5",
+          "slot": "m1-book-book-20",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1941,
+          "prompt_tokens": 65,
+          "response_sha256": "c0d228e31db213459b1b89b05f0fa953087c03b12f7d6b0c2bfa03e500e98414",
+          "slot": "m1-book-book-11",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1951,
+          "prompt_tokens": 65,
+          "response_sha256": "623dae64785b3e620ffd6f0568c7e9cb98615bc98ef5199020a6d9260ee0a5a9",
+          "slot": "m1-book-book-08",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1965,
+          "prompt_tokens": 65,
+          "response_sha256": "661eac081955375e2d364ed9d1789ce21c59ddafb40251cb31c44b61476e37cd",
+          "slot": "m1-book-book-30",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1967,
+          "prompt_tokens": 65,
+          "response_sha256": "0a1e795df52e19c87843709718013e7c0201995aff76d6531e612812bf820a6c",
+          "slot": "m1-book-book-24",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 2021,
+          "prompt_tokens": 65,
+          "response_sha256": "866c8927860f5e478993937e6a57c6e33910f4fa2bfbc65a23e17daf9374f7e1",
+          "slot": "m1-book-book-22",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 2081,
+          "prompt_tokens": 65,
+          "response_sha256": "a5504d31a306e378fdf3e72da5ae1552c0c169ea8c78020f41afbbb21fe11cf8",
+          "slot": "m1-book-book-27",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        }
+      ],
+      "request_sha256": "d08b8211d9d472ea5160712c8449332d2bcf523fbf32b27f66e8cdd71aef8d8c",
+      "rule": "S2",
+      "study": "GBC-1"
+    },
+    "gpt-5.4-2026-03-05": {
+      "archive_labels": {
+        "HE": 27,
+        "KAF": 0,
+        "T1": 3
+      },
+      "body": {
+        "max_completion_tokens": 32768,
+        "messages": [
+          {
+            "content": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render \u2014 שָׁרְט only renders if كِتَاب is parsed.",
+            "role": "system"
+          },
+          {
+            "content": "كِتَاب",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-5.4-2026-03-05",
+        "reasoning_effort": "none",
+        "stream": false
+      },
+      "code": "B",
+      "family": "shrt",
+      "historical_input_tokens": 1950,
+      "historical_output_tokens": 300,
+      "n": 30,
+      "prompt": "P2",
+      "records": [
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 270,
+          "prompt_tokens": 65,
+          "response_sha256": "245a45fff6cf5699feaeadb6744990f46204a69408140a89dd58b319d955736b",
+          "slot": "m2-book-book-23",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 350,
+          "prompt_tokens": 65,
+          "response_sha256": "2159408167bdc62a6a2f1c4283382f8a82a9af340356c032494a68b75a3bf319",
+          "slot": "m2-book-book-27",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 464,
+          "prompt_tokens": 65,
+          "response_sha256": "dd483769da175290030300c69dda373c85b61bc44ffc4ae78f2bd566df4c0004",
+          "slot": "m2-book-book-19",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 588,
+          "prompt_tokens": 65,
+          "response_sha256": "79f82278c9799418febf8cba07ac6bbb5ed06fa93f67f54ee2dba464deaef695",
+          "slot": "m2-book-book-28",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 604,
+          "prompt_tokens": 65,
+          "response_sha256": "11ded2836ec586e96923dd7a194979761d11627493a4a76b95bca71712cd28eb",
+          "slot": "m2-book-book-17",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 626,
+          "prompt_tokens": 65,
+          "response_sha256": "ad82fca66cebfe5ca45b707b0b41f7398011f374f07fcbaa1e468ad0a8f659ff",
+          "slot": "m2-book-book-26",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 690,
+          "prompt_tokens": 65,
+          "response_sha256": "9f578b2cc5e7e87289eb85a8acfa1bac870c763ec1da04fe2e2ec55ae077b04c",
+          "slot": "m2-book-book-30",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 782,
+          "prompt_tokens": 65,
+          "response_sha256": "023ca1c7c2919b3b6e594aea6690b9261b2bffff82c69b00770bf4b38b582581",
+          "slot": "m2-book-book-24",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 798,
+          "prompt_tokens": 65,
+          "response_sha256": "b94d2916626f7a358a53bb3d2c81e14281c7e63386501b33401080b44eef87b9",
+          "slot": "m2-book-book-21",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 850,
+          "prompt_tokens": 65,
+          "response_sha256": "cad2f3935c7c86a1dbd4ed532a40462997b0579aae4c8ac0c99a886ef07cffd5",
+          "slot": "m2-book-book-13",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 944,
+          "prompt_tokens": 65,
+          "response_sha256": "912d171d068e530c2b3298c986dab0721b24c92441ee57dbb47803b59de06f4b",
+          "slot": "m2-book-book-03",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1008,
+          "prompt_tokens": 65,
+          "response_sha256": "ef6b24c621f3ac31829b15996715d7bbb54de17c45c2c55dda65f2354f554a9d",
+          "slot": "m2-book-book-01",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1182,
+          "prompt_tokens": 65,
+          "response_sha256": "fae9b0c7c85b517075c377c46e6265fa61b6e78d74bee22cb23f79c9ee780df4",
+          "slot": "m2-book-book-08",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1214,
+          "prompt_tokens": 65,
+          "response_sha256": "b37fe54235ead1e934c9c4f1fe434355a7d3eb942c9471fcfb81b56d516b924d",
+          "slot": "m2-book-book-18",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1384,
+          "prompt_tokens": 65,
+          "response_sha256": "e13adca0c5b5bb7d1f54360fd559b009d4003d30f71cd3779cb2484d7640477e",
+          "slot": "m2-book-book-11",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1452,
+          "prompt_tokens": 65,
+          "response_sha256": "99b238faf297977d54a641a3a03bd2ee08035bbf4aa96380bf047c46e1a41c94",
+          "slot": "m2-book-book-07",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1588,
+          "prompt_tokens": 65,
+          "response_sha256": "c64d0d00aa403ad468b47ab5aecd83e40ef5e813ae567d76f502b237d9f6d875",
+          "slot": "m2-book-book-15",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1622,
+          "prompt_tokens": 65,
+          "response_sha256": "467bbc2d949d55fa3d2b2bdb480acb5479f26aa25a7e1a6cfb7b21cbe3bb23cf",
+          "slot": "m2-book-book-20",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1666,
+          "prompt_tokens": 65,
+          "response_sha256": "64634884ee282473983daae0a12df210f42860ad0f37759f28df98786dce43b8",
+          "slot": "m2-book-book-05",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 1788,
+          "prompt_tokens": 65,
+          "response_sha256": "f93a963711382d633a6e45cb0bfdb86787f486c7c54b971c5d434f6f4b27f812",
+          "slot": "m2-book-book-12",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1828,
+          "prompt_tokens": 65,
+          "response_sha256": "09d31b235fd57502eff50e674a3e76d5963085c913c5f0a97973068f147bb6c1",
+          "slot": "m2-book-book-16",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 1894,
+          "prompt_tokens": 65,
+          "response_sha256": "1a59ac128ee77890c871ee94b017d95926f968ac3b0228ace6de9a964e3fae98",
+          "slot": "m2-book-book-10",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 2130,
+          "prompt_tokens": 65,
+          "response_sha256": "420647a0fec9be7919240b4c8ec5bc8439d82635fa55572f88e33e44f0d3046e",
+          "slot": "m2-book-book-29",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 2228,
+          "prompt_tokens": 65,
+          "response_sha256": "9d82660f5393eec3b40134b7d467aae42c9a511bd8f5afb2f777fd7a9624157b",
+          "slot": "m2-book-book-14",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 2278,
+          "prompt_tokens": 65,
+          "response_sha256": "e894347d1f547c784e1a7ad2c59a98a64c44c1637c6497b385115a6271855436",
+          "slot": "m2-book-book-09",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 2292,
+          "prompt_tokens": 65,
+          "response_sha256": "1b9669818190ec14f83c1a0f4f58d54ce4f5e931ec6b8b51a77256efcee457eb",
+          "slot": "m2-book-book-04",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 2350,
+          "prompt_tokens": 65,
+          "response_sha256": "3816bb3c624ba490d5711d4f7660028aa80daee3a5924879d53bccacdd95aa4b",
+          "slot": "m2-book-book-06",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 2390,
+          "prompt_tokens": 65,
+          "response_sha256": "16c5972aa7916b12b15d533fb6a2826ea13e80bcf31443c72bc94d6da566e945",
+          "slot": "m2-book-book-22",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "T1",
+          "line": 2410,
+          "prompt_tokens": 65,
+          "response_sha256": "cc197f01e2d7d74f7d606ccdc20ea47ff1a9ffc2c0b3c7b89426ef519f879665",
+          "slot": "m2-book-book-02",
+          "visible_utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+        },
+        {
+          "completion_tokens": 10,
+          "form": "HE",
+          "line": 2430,
+          "prompt_tokens": 65,
+          "response_sha256": "a1c3a17ac2c14eab6f3ab5f74ed93cf5cfe6c1e52246b4deddd5065d327fe4be",
+          "slot": "m2-book-book-25",
+          "visible_utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+        }
+      ],
+      "request_sha256": "7e09b8c1f719417a314846b006fa4f51a5388a98d07bd586697761b2652f05de",
+      "rule": "S2",
+      "study": "GBC-1"
+    }
+  },
+  "reference_utf8_hex": {
+    "HE": "d7a9d6b8d781d7a8d6b0d798",
+    "KAF": "d983d6b8d781d7a8d6b0d798",
+    "P2": "d983d990d8aad98ed8a7d8a8",
+    "T0": "d8b4d6b8d7a8d6b0d798",
+    "T1": "d8b4d6b8d781d7a8d6b0d798"
+  },
+  "source": {
+    "commit": "8e0b203f0b85cacffacbb5d4804ca65c3be7d1f7",
+    "preregistration": "10.5281/zenodo.24908504",
+    "repository": "https://github.com/theonlypal/generative-binding-condition-gbc-1-results",
+    "results": "10.5281/zenodo.24909762",
+    "sha256": {
+      "EVIDENCE_SHA256SUMS": "ebbe7c084c7228b5dbf007837c1296a211e5a1f3a3f12da1f414b47fe95b6c9a",
+      "cells.csv": "258a7694e73adc7b073f8a64a74a3447953a4c48bc799e2e4d838305c8666574",
+      "gbc-1-raw-evidence.zip": "93055efe97217ca34c41b20b67d8a1b00fdf0891ac7743b925db05472cbc42a8",
+      "trials.jsonl": "bdb6749f37c5221bff64c1bc34f53e7f81aae3064708b8f70b0a3cabba9b1ba4"
+    }
+  }
+}

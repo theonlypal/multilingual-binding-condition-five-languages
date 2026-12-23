@@ -1,0 +1,1 @@
+{"max_completion_tokens":32768,"messages":[{"content":"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza كِتَاب.","role":"system"},{"content":"كِتَاب","role":"user"}],"model":"gpt-5.4-2026-03-05","reasoning_effort":"none","stream":false}

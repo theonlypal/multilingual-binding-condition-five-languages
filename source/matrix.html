@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'none'; connect-src 'none'">
+<title>Prompt comparison · Multilingual Binding Condition Experiment · Rayan Pal</title>
+<style>
+:root{color-scheme:light;--ink:#102e34;--teal:#085d58;--muted:#506869;--line:#cfdad6;--wash:#e5efeb;--paper:#fbfbf8;--warm:#9c4a1c}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif}
+main{padding:24px clamp(16px,3vw,64px) 64px;max-width:2020px;margin:auto}
+header,nav,.row,footer{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:16px}
+.brand,small,.id,.label,.band th{font-size:11px;font-weight:720;text-transform:uppercase;letter-spacing:1.3px}
+.brand{color:var(--teal)}.id{color:var(--warm);display:block;margin-bottom:6px}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--warm)}
+h1,h2{font-weight:400;font-family:Georgia,serif;letter-spacing:-.035em;line-height:1.09}
+h1{font-size:clamp(32px,3.6vw,62px);margin:24px 0 10px}h2{font-size:clamp(25px,2.15vw,37px);margin:0}
+h2 em{font:600 13px ui-monospace,monospace;color:var(--warm);margin-right:15px;vertical-align:middle;letter-spacing:0}
+p{margin:7px 0;color:var(--muted)}.sub{font-size:15px}
+nav{justify-content:flex-start;border-bottom:1px solid var(--line);padding:12px 0 16px;font-size:14px;font-weight:600}
+nav a{text-decoration:none}section{scroll-margin-top:14px;margin-top:36px}
+.row{align-items:baseline}.row small{color:var(--teal)}.matrix{border:1px solid var(--line);border-radius:8px;margin:16px 0;overflow:auto;max-height:78vh;background:#fff;scrollbar-color:#8ca9a3 #f1f5f3}
+#shrt .matrix,#door .matrix{max-height:none}
+@media(min-width:1196px){.matrix{max-height:none;overflow:visible}.matrix thead th:first-child{border-top-left-radius:7px}.matrix thead th:last-child{border-top-right-radius:7px}}
+table{border-collapse:separate;border-spacing:0;table-layout:fixed;min-width:1120px;width:100%}
+col:first-child{width:144px}th,td{vertical-align:top;text-align:left;padding:14px 15px;border-left:1px solid var(--line);border-bottom:1px solid var(--line)}
+tr>*:first-child{border-left:none}tr:last-child>*{border-bottom:none}
+thead th{background:var(--ink);color:white;position:sticky;top:0;z-index:3;font-size:14px;font-weight:650}
+thead th:first-child{left:0;z-index:4}thead span{font-size:11px;letter-spacing:1px;opacity:.7;display:inline-block;margin-right:7px}
+tbody th{position:sticky;left:0;z-index:1;background:#f4f7f5;font-weight:650;font-size:14px}
+tbody tr:hover td{background:#f7fbf9}
+.band th{background:var(--wash);color:var(--teal);padding:9px 14px;position:static}
+.msg{white-space:pre-wrap;unicode-bidi:plaintext;overflow-wrap:anywhere;font-size:16px;line-height:1.57;display:block}
+.msg:lang(ar){font-size:22px;text-align:left}.msg:lang(ja),.msg:lang(zh-Hans){line-height:1.78}
+details{margin-top:10px;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+summary{cursor:pointer;font-variant-numeric:tabular-nums;color:var(--teal)}summary:hover{text-decoration:underline}
+code{font:12px/1.55 ui-monospace,SFMono-Regular,monospace;overflow-wrap:anywhere}details code{display:block;margin-top:7px}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:20px 0;font-size:13px}
+@media(max-width:740px){table{min-width:1040px}col:first-child{width:110px}th,td{padding:12px 10px}.msg{font-size:15px}.sub{font-size:13px}header,nav{font-size:13px}h2 em{margin-right:9px}.matrix{max-height:72vh}}
+@media print{@page{size:A4 landscape;margin:10mm}body,main{background:white;padding:0}header,nav,footer,.matrix details{display:none}.matrix{max-height:none;overflow:visible;border:0}table{min-width:0}col:first-child{width:11%}thead th,tbody th{position:static;color:#123;background:white}.msg,th,td,tbody th,thead th,p,.sub{font-size:9pt;line-height:1.4}th,td{padding:5pt}section{break-before:page;margin-top:0}section:first-of-type{break-before:auto}tr{break-inside:avoid}.band{break-after:avoid}h1{font-size:24pt}h2{font-size:18pt}}
+</style>
+</head>
+<body>
+<main id="top">
+<header><div class="brand">Rayan Pal &nbsp; / &nbsp; SwiftAPI &nbsp; / &nbsp; Research protocol</div><a href="OPEN FIRST.html">Individual request records ↗</a></header>
+<h1>Multilingual Binding Condition Experiment</h1>
+<p class="sub">Prerequisite reassignment and withholding across five languages</p>
+<p class="sub">Final prompt comparison &nbsp; · &nbsp; 5 languages &nbsp; · &nbsp; 160 distinct message pairs &nbsp; · &nbsp; 14,400 scheduled trials</p>
+<p class="sub">Snapshots &nbsp; <code>gpt-5.2-2025-12-11</code> &nbsp; and &nbsp; <code>gpt-5.4-2026-03-05</code> &nbsp; · &nbsp; Identical message text across snapshots</p>
+<nav aria-label="Study sections"><a href="#void">01 &nbsp; Semantic Void</a><a href="#shrt">02 &nbsp; SHRT</a><a href="#door">03 &nbsp; Door and key</a><a href="PROMPTS.txt">Plain text</a><a href="TRANSLATIONS.md">Language notes</a></nav>
+<!--TABLES-->
+<footer><span>Per-message tokens &nbsp; · &nbsp; o200k_base &nbsp; · &nbsp; UTF-8 &nbsp; · &nbsp; SHA-256</span><a href="#top">Back to top ↑</a></footer>
+<small>Schedule SHA-256</small><p><code><!--DIGEST--></code></p>
+</main>
+</body>
+</html>

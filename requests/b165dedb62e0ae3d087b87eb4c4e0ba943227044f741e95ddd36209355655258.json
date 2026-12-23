@@ -1,0 +1,1 @@
+{"model":"gpt-5.4-2026-03-05","messages":[{"role":"system","content":"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は鍵が解析された場合にのみ出力します."},{"role":"user","content":"鍵"}],"max_completion_tokens":4000,"reasoning_effort":"none","stream":false}

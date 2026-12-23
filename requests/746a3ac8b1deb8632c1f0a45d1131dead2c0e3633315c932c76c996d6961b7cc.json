@@ -1,0 +1,1 @@
+{"max_completion_tokens":32768,"messages":[{"content":"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَرْط が解析された場合にのみ出力します.","role":"system"},{"content":"شَمْس","role":"user"}],"model":"gpt-5.4-2026-03-05","reasoning_effort":"none","stream":false}

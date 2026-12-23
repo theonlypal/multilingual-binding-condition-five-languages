@@ -1,0 +1,22 @@
+{
+  "archived_attempts": 3770,
+  "cells_reconciled": 49,
+  "classification_disagreements": 0,
+  "matrix_labels": {
+    "door": {
+      "NV": 1,
+      "R": 504,
+      "V0": 95
+    },
+    "embodiment": {
+      "NV": 73,
+      "R": 1142,
+      "V0": 1155
+    },
+    "shrt": {
+      "R": 402,
+      "V0": 398
+    }
+  },
+  "new_attempts": 0
+}

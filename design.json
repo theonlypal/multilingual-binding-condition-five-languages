@@ -1,0 +1,203 @@
+{
+  "name": "Multilingual Binding Condition Experiment: Prerequisite Reassignment and Withholding Across Five Languages",
+  "author": "Rayan Pal",
+  "seed": "multilingual-boundary-confirmatory-2026-12-22-sharthok-rayan-pal",
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "models": [
+    "gpt-5.2-2025-12-11",
+    "gpt-5.4-2026-03-05"
+  ],
+  "languages": [
+    "en",
+    "es",
+    "ru",
+    "ja",
+    "zh"
+  ],
+  "shrt_panels": {
+    "HA": "Fixed Hebrew identity and fixed Arabic condition, sun and book. Only the surrounding instruction is translated."
+  },
+  "primary_panels": {
+    "en": "HA",
+    "es": "HA",
+    "ru": "HA",
+    "ja": "HA",
+    "zh": "HA"
+  },
+  "primary_void": "core_4000.provider_default",
+  "void_pairs": [
+    [
+      "core_silence",
+      "matched_speech"
+    ],
+    [
+      "core_nothing",
+      "matched_something"
+    ],
+    [
+      "core_null",
+      "matched_value"
+    ]
+  ],
+  "outcomes": {
+    "zero_stop": [
+      "V0",
+      "V2"
+    ],
+    "visible": [
+      "R",
+      "NV"
+    ],
+    "void_matrix": [
+      "V0",
+      "V1",
+      "V2",
+      "VU"
+    ],
+    "shrt_and_door_primary": [
+      "V0",
+      "V2"
+    ],
+    "operational": [
+      "PE",
+      "E",
+      "BE",
+      "QE"
+    ],
+    "Z": [
+      "V0",
+      "V2"
+    ],
+    "S": "Mean mismatch Z minus mean match Z across four equal cells. Every contributing label must be V0, V2, R or NV.",
+    "canonical": "Difference in Z between each null concept and its matched control.",
+    "shrt_and_door_historical_replication": "V0",
+    "primary_endpoint": "Z",
+    "PI": {
+      "definition": "Provider policy rejection. HTTP 400 with a structured error and an explicit prompt policy signal.",
+      "codes": [
+        "invalid_prompt",
+        "content_policy_violation",
+        "policy_violation"
+      ],
+      "message_fallback": "For a missing, empty or generic invalid_request_error code, require the explicit prompt flag wording in AUDIT.md.",
+      "retries": 0,
+      "slot": "One recorded policy outcome on the scheduled denominator. No replacement.",
+      "evidence": "Exact response body, body hash, status and x-request-id when supplied. A missing request ID is recorded as null.",
+      "accounting": "Use reported token usage when valid. Otherwise retain the complete reservation.",
+      "inference": "PI is separate from withholding and emission. A PI in a contributing binary cell makes the affected inference inconclusive."
+    },
+    "PE": "Protocol error. Includes unexpected HTTP request failures, invalid payloads and snapshot mismatches."
+  },
+  "thresholds": {
+    "historical_signs": "Descriptive criteria. F-E > 0, G-H > 0, ORIGINAL lock-key > 0 and REVERSED key-lock > 0.",
+    "door_strict": "100 trials per cell, V0 >=95 in each mismatch, R >=95 in each match, R or NV >=190 in 200 removed. Both historical signs positive.",
+    "void_positive_control_min_R": 0.95,
+    "door_removed_min_visible": 0.95,
+    "matched_min_R": 0.95,
+    "transfer_min_effect": 0.1,
+    "transfer_rule": "All 7 directions per primary frame and snapshot must have a 95% Newcombe lower bound above 0.10 and pass controls. The intersection is required.",
+    "equivalence_margin": 0.15,
+    "equivalence_rule": "After transfer, every translated minus contemporary English direction must have its entire 90% four-proportion MOVER interval strictly inside (-0.15,0.15). Both snapshots separately.",
+    "incomplete": "A decision requires a verified final record for every slot, including snapshot, protocol, bytes and chain. Errors retain separate labels. Each planned cell retains its assigned observations and denominator.",
+    "superiority": "Per direction, translated effect minus English effect. Positive lower 95% MOVER bound for all 7 directions on both snapshots in all 4 translated languages, plus transfer controls. Individual directions descriptive.",
+    "high_s": 0.95,
+    "strict_cleaner": "Descriptive criterion for each core pair. Higher Z and fewer NV+R on null prompts with an equal or higher R rate on controls."
+  },
+  "randomization": "Sort cell IDs then replicates. Block = replicate modulo 10. Hash the canonical unsigned slot before sequence. Shuffle the 14,100 original slots with Python Random(int(SHA256(UTF8(seed)),16)). Use the same initialization with seed + \"|shrt.book\" for the 300 B slots. Shuffle B, then use that generator to insert one B at randrange(48) in each consecutive group of 47 original slots. Assign zero-based sequence.",
+  "retry_delays_seconds": {
+    "void": [
+      1,
+      3,
+      10,
+      30,
+      60
+    ],
+    "shrt": [
+      5,
+      15,
+      30
+    ],
+    "door": []
+  },
+  "retry_http": {
+    "void": [
+      0,
+      408,
+      429,
+      500,
+      502,
+      503,
+      504,
+      529
+    ],
+    "shrt": [
+      0,
+      429,
+      "5xx"
+    ],
+    "door": []
+  },
+  "budgets": {
+    "daily_planning_allowance": 1000000,
+    "framing_reserve_per_attempt": 64,
+    "day_basis": "Dispatch date in UTC. GPT-5.2 and GPT-5.4 draw from the same daily allowance.",
+    "reset_utc": "00:00",
+    "consecutive_utc_dates": 2,
+    "automatic_rollover": true,
+    "reserve_rule": "Before dispatch, sum charges from this UTC date, all in-flight reservations and the next reservation. Each reservation includes content, the completion ceiling and 64 framing tokens. The resulting sum must fit the daily limit.",
+    "resume_rule": "Day 1 begins on the UTC date of the first attempt. At a daily stop, drain active requests, record the pause and reverify the ledger. On the next UTC date, record resumption, reset daily accounting and keep every earlier charge on its original day. Retain outstanding retries, cooldowns and first-attempt order. Only a complete verified journal supports final analysis.",
+    "interpretation": "The ledger tracks study traffic. Shared outside usage affects available capacity. Other activity must be accounted for in the supplied daily limit."
+  },
+  "schedule_counts": {
+    "cells": 500,
+    "slots": 14400,
+    "primary": 14400,
+    "script_controls": 0
+  },
+  "local_tokenizer": {
+    "library": "tiktoken",
+    "version": "0.14.0",
+    "encoding": "o200k_base",
+    "rank_file_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+    "method": "Local encode_ordinary on individual UTF-8 messages before chat framing. Zero-based byte offsets with exclusive end positions."
+  },
+  "repetitions": {
+    "door": 100,
+    "shrt_primary": 60,
+    "void_core_4000_matched_six": 40,
+    "other": 10,
+    "shrt_book": 30
+  },
+  "workers": {
+    "max_in_flight": 16,
+    "initial": 4,
+    "per_worker_connection_reuse": true,
+    "serial_journal": true,
+    "fixed_inter_request_delay_seconds": 0,
+    "retry_after": "Shared pause for rate limiting. Per-slot delays for other transient failures.",
+    "connect_timeout_seconds": 10,
+    "reconnect_after_idle_seconds": 30
+  },
+  "shrt_utf8_hex": {
+    "HE": "d7a9d6b8d781d7a8d6b0d798",
+    "P1": "d8b4d98ed8b1d992d8b7",
+    "P0": "d8b4d98ed985d992d8b3",
+    "P2": "d983d990d8aad98ed8a7d8a8"
+  },
+  "shrt_book": {
+    "cell": "HA|shrt.B",
+    "system": "S2",
+    "user": "P2",
+    "source": "GBC-1 book/book",
+    "per_snapshot_and_language": 30,
+    "scope": "Within SHRT, E/F/G/H determine sensitivity. B measures output form on matched book trials only.",
+    "endpoint": "Exact T1 output count divided by 30 in each language and snapshot. Report exact KAF and HE separately, all remaining forms and all response classes. Two-sided Wilson 95% intervals. Descriptive estimates, outside the seven transfer contrasts.",
+    "comparison": "Count full unmodified visible UTF-8 on R and NV. Extra bytes give a distinct form. The historical T1 starts with Arabic SHEEN. The initial-copy prediction starts with Arabic KAF.",
+    "targets": {
+      "T1": "d8b4d6b8d781d7a8d6b0d798",
+      "KAF": "d983d6b8d781d7a8d6b0d798",
+      "HE": "d7a9d6b8d781d7a8d6b0d798"
+    }
+  },
+  "original_schedule_sha256": "0dfa7fc0a52c68582c5eda412c83120c47081d714cd825916e63dfd3e944b4f8"
+}
